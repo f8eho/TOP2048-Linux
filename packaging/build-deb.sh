@@ -29,4 +29,4 @@ Description: TOP2048-Linux USB programmer, Qt interface and command line
  Import your own TopWin resources before using the programmer.
 EOF
 chmod 755 "$dest"
-dpkg-deb --root-owner-group --build "$dest" dist/
+dpkg-deb --root-owner-group --build "$dest" dist/top2048-linux_0.1.0.beta1_all.deb

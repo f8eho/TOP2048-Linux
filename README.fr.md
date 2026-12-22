@@ -9,7 +9,7 @@ consignes matérielles restent en français en mode anglais.
 
 Depuis le dossier contenant le paquet, exécuter les commandes suivantes.
 
-    sudo apt install ./top2048-linux_0.1.0~beta1_all.deb
+    sudo apt install ./top2048-linux_0.1.0.beta1_all.deb
     top2048-gui
 
 Le paquet fournit l’entrée du menu et la règle udev. Rebrancher le TOP2048.

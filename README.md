@@ -20,7 +20,7 @@ power source during a test.
 On Debian-based systems providing Python 3.10+, python3-pyside6.qtwidgets,
 python3-usb and libusb, install the downloaded package from its directory.
 
-    sudo apt install ./top2048-linux_0.1.0~beta1_all.deb
+    sudo apt install ./top2048-linux_0.1.0.beta1_all.deb
     top2048-gui
 
 Alternatively install the Python package in a virtual environment from source.
