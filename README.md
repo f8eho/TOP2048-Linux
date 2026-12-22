@@ -37,22 +37,37 @@ or source install, install the rule from this repository and reconnect the devic
 
 ## First start
 
-The built-in TopWin 2.52 catalog works offline without setup. All 556 FPGA files are bundled in SQLite. For logic libraries and diagrams, use File → Import TopWin resources… and select your own trusted TopWin En 2.52 or 3.50 device2048.lst alongside Blib,
-or a ZIP of the extracted installation. Do not select the Windows installer.
-Keep filenames and case intact. Include place for diagrams and Ttl74.lib,
-Cmos40.lib and Cmos45.lib for logic tests. To update the import use the CLI.
+**No TopWin installation or manual import is required to get started.**
+On first launch, TOP2048-Linux creates a personal SQLite database from the
+bundled TopWin En 2.52 catalog and 556 FPGA configuration files. You can
+browse 3,162 entries offline. The USB drivers load FPGA data directly from
+SQLite and check its SHA-256 digest before use.
 
-    top2048 import-catalog /path/to/TopWin
+1. Launch `top2048-gui` and search for a device, for example `X2816A`.
+2. Connect the TOP2048 with the ZIF socket empty. Choose **Detect USB**.
+3. Before inserting a chip, check the exact part, package, adapter, orientation
+   and supply voltage. Use a spare chip for the first trial.
+
+The CLI equivalents for catalog lookup and USB detection are
+
     top2048 list X2816A
     top2048 info X2816A
     top2048 probe
 
-The application stores the parsed catalog and private resources in
-`~/.local/share/top2048/catalog.sqlite3` (or under XDG_DATA_HOME).
-It checks stored SHA-256 digests before loading resources directly into
-memory. This checks integrity, not the origin of the files.
-Keep your original media. Developer migration reports still require the
-original executable and analysis files.
+### Optional logic tests and placement diagrams
+
+To add TopWin logic vectors or placement images, choose **File → Import TopWin
+resources…**. Select `device2048.lst` in a trusted, extracted TopWin En 2.52
+or 3.50 folder, or select a ZIP of that folder. Keep `Blib/`, `place/`,
+`Ttl74.lib`, `Cmos40.lib` and `Cmos45.lib` alongside the list.
+
+**Import replaces the active catalog and hardware resources.** A list alone
+will remove the bundled FPGA files from your personal database. Close the
+application and back up the database before replacing its contents.
+The default location is `~/.local/share/top2048/catalog.sqlite3`, or
+`$XDG_DATA_HOME/top2048/catalog.sqlite3` if set. The CLI import command is
+
+    top2048 import-catalog /path/to/TopWin
 
 ## License and scope
 

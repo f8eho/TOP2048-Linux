@@ -16,14 +16,25 @@ Depuis le dossier contenant le paquet, exécuter les commandes suivantes.
 Le paquet fournit l’entrée du menu et la règle udev. Rebrancher le TOP2048.
 Pour une installation Python, suivre le [guide](README.md).
 
-## Importer ses ressources
+## Premier démarrage
 
-Le catalogue 2.52 et les 556 fichiers FPGA sont déjà intégrés. Pour ajouter les bibliothèques logiques et les illustrations, choisir **Fichier → Importer les ressources TopWin…** et sélectionner le fichier device2048.lst de sa copie de TopWin En 2.52 ou 3.50
-ou un ZIP du dossier décompressé. Conserver l’arborescence et la casse de Blib,
-place et des bibliothèques logiques. La liste seule suffit pour consulter les
-références, mais les pilotes USB dépendent des fichiers FPGA. Aucun programme
-Windows n’est exécuté. Pour remplacer l’import, fermer Qt puis utiliser
-`top2048 import-catalog /chemin/vers/TopWin`.
+Le catalogue 2.52 et les 556 fichiers FPGA sont intégrés dans SQLite.
+Aucune installation de TopWin ni aucun import ne sont requis. Rechercher
+`X2816A` dans le catalogue. Brancher le TOP2048 avec le support ZIF vide,
+puis cliquer sur **Détecter en USB**.
+
+### Bibliothèques logiques et illustrations facultatives
+
+Pour les ajouter, choisir **Fichier → Importer les ressources TopWin…** et
+sélectionner `device2048.lst` dans un dossier TopWin En 2.52 ou 3.50 complet,
+ou un ZIP de ce dossier. Conserver `Blib/`, `place/`, `Ttl74.lib`,
+`Cmos40.lib` et `Cmos45.lib` à côté du fichier.
+
+**L’import remplace le catalogue et les ressources matérielles.** Importer
+une liste seule retire les configurations FPGA de la base personnelle.
+Avant tout remplacement, fermer Qt et sauvegarder le fichier dont le chemin
+figure dans **Fichier → Contenu de la base…**. En ligne de commande,
+utiliser `top2048 import-catalog /chemin/vers/TopWin`.
 
 SQLite conserve les lignes dans source_lines et les fichiers dans topwin_assets
 avec leur chemin relatif, leur empreinte SHA-256 et leurs octets d’origine.
