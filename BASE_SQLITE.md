@@ -1,6 +1,6 @@
 # TOP2048-Linux · Contenu de la base SQLite
 
-La base de départ inclut device2048.lst de TopWin En 2.52 en table et en copie originale. La consultation fonctionne dès le premier lancement. Les fichiers FPGA et les bibliothèques de tests peuvent être ajoutés par **Fichier → Importer les ressources TopWin…**.
+La base de départ inclut device2048.lst de TopWin En 2.52 en table et en copie originale. Les 556 fichiers FPGA .bit sont intégrés sous forme de BLOB dans topwin_assets et consultables dans la vue bitstreams. Les bibliothèques de tests logiques et les illustrations peuvent être ajoutées par **Fichier → Importer les ressources TopWin…**.
 
 Le fichier `catalog.sqlite3` regroupe le catalogue, les ressources matérielles et les réglages locaux. Son chemin est affiché dans **Fichier → Contenu de la base…**.
 

@@ -348,6 +348,23 @@ class Catalog:
         variants = ", ".join(f"{d.label} [{d.fingerprint[:12]}]" for d in matches[:10])
         raise ValueError(f"Référence ambiguë « {selector} ». Choisir un identifiant affiché ({variants}).")
 
+    def _upgrade_bundled_assets(self, db):
+        # Only the previous bundled catalog, never a user import.
+        if db.execute("SELECT 1 FROM topwin_assets WHERE name LIKE '%.bit' LIMIT 1").fetchone():
+            return
+        starter = Path(__file__).with_name("starter.db")
+        with closing(sqlite3.connect(starter.resolve().as_uri() + "?mode=ro", uri=True)) as seed:
+            digest = seed.execute("SELECT sha256 FROM sources WHERE role='active'").fetchone()[0]
+            with db:
+                db.execute("BEGIN IMMEDIATE")
+                if not db.execute("SELECT 1 FROM sources WHERE role='active' AND path=? AND sha256=?",
+                                  ("embedded:device2048.lst", digest)).fetchone():
+                    return
+                db.executemany("INSERT OR IGNORE INTO topwin_assets VALUES (?,?,?)",
+                               seed.execute("SELECT name,sha256,content FROM bitstreams"))
+                catalog_index.rebuild(db, self.entries(db=db))
+        self._assets = None
+
     def initialize(self):
         if self.path.is_file():
             with closing(self.connect()) as connection:
@@ -363,6 +380,8 @@ class Catalog:
                                 catalog_index.rebuild(connection, self.entries(db=connection))
                     sources = {row["role"]: row for row in connection.execute("SELECT * FROM sources")}
                     if "active" in sources:
+                        if sources["active"]["path"] == "embedded:device2048.lst":
+                            self._upgrade_bundled_assets(connection)
                         if all(row["parser_version"] == PARSER_VERSION for row in sources.values()):
                             return
                         paths = {role: Path(row["path"]) for role, row in sources.items()}

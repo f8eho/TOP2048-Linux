@@ -37,7 +37,7 @@ or source install, install the rule from this repository and reconnect the devic
 
 ## First start
 
-The built-in TopWin 2.52 catalog works offline without setup. For hardware support, use File → Import TopWin resources… and select your own trusted TopWin En 2.52 or 3.50 device2048.lst alongside Blib,
+The built-in TopWin 2.52 catalog works offline without setup. All 556 FPGA files are bundled in SQLite. For logic libraries and diagrams, use File → Import TopWin resources… and select your own trusted TopWin En 2.52 or 3.50 device2048.lst alongside Blib,
 or a ZIP of the extracted installation. Do not select the Windows installer.
 Keep filenames and case intact. Include place for diagrams and Ttl74.lib,
 Cmos40.lib and Cmos45.lib for logic tests. To update the import use the CLI.
@@ -57,7 +57,7 @@ original executable and analysis files.
 ## License and scope
 
 Original code © 2026 F8EHO, GPL-3.0-only. See LICENSE. Independent project.
-TopWin executables, FPGA configurations, libraries, diagrams
-and private memory dumps are not shipped. The starter database contains device2048.lst and parsed catalog rows. The SQL bootstrap data contains
+TopWin executables, logic libraries, diagrams
+and private memory dumps are not shipped. The starter database contains device2048.lst, parsed catalog rows and FPGA configurations. The SQL bootstrap data contains
 technical metadata derived from TopWin 2.52. Its redistribution remains
 under review before any public release. The license covers original code only.

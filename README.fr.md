@@ -18,7 +18,7 @@ Pour une installation Python, suivre le [guide](README.md).
 
 ## Importer ses ressources
 
-Le catalogue 2.52 est déjà intégré. Pour les opérations matérielles, choisir **Fichier → Importer les ressources TopWin…** et sélectionner le fichier device2048.lst de sa copie de TopWin En 2.52 ou 3.50
+Le catalogue 2.52 et les 556 fichiers FPGA sont déjà intégrés. Pour ajouter les bibliothèques logiques et les illustrations, choisir **Fichier → Importer les ressources TopWin…** et sélectionner le fichier device2048.lst de sa copie de TopWin En 2.52 ou 3.50
 ou un ZIP du dossier décompressé. Conserver l’arborescence et la casse de Blib,
 place et des bibliothèques logiques. La liste seule suffit pour consulter les
 références, mais les pilotes USB dépendent des fichiers FPGA. Aucun programme

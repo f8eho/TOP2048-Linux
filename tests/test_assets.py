@@ -62,6 +62,13 @@ class AssetTest(unittest.TestCase):
             catalog.initialize()
             self.assertEqual(catalog.setting('test'), 'keep')
             with closing(catalog.connect()) as db:
-                self.assertEqual(db.execute("SELECT name FROM topwin_assets").fetchone()[0], 'device2048.lst')
-                self.assertEqual(db.execute('SELECT count(*) FROM topwin_assets').fetchone()[0], 1)
+                self.assertEqual(db.execute('SELECT count(*) FROM bitstreams').fetchone()[0], 556)
+                self.assertEqual(db.execute('SELECT count(*) FROM topwin_assets').fetchone()[0], 557)
                 self.assertEqual(db.execute('SELECT count(*) FROM validations').fetchone()[0], 0)
+                db.execute("DELETE FROM topwin_assets WHERE name LIKE '%.bit'")
+                db.commit()
+            catalog.initialize()
+            self.assertEqual(catalog.setting('test'), 'keep')
+            self.assertTrue((catalog.resource_directory() / 'Blib/top2003.bit').is_file())
+            with closing(catalog.connect()) as db:
+                self.assertEqual(db.execute("SELECT count(*) FROM operations WHERE operation='read'").fetchone()[0], 2144)
