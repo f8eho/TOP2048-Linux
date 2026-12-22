@@ -1,5 +1,7 @@
 """Private, byte-exact TopWin resources. Never execute imported files."""
 import hashlib
+from dataclasses import dataclass, field
+from fnmatch import fnmatchcase
 from pathlib import Path
 import tempfile
 
@@ -35,25 +37,44 @@ def replace_assets(db, source, lists):
                     for name, data in resources(source, lists)))
 
 
+@dataclass(frozen=True)
+class Resource:
+    """Read-only path over a verified memory snapshot of the catalog."""
+    files: dict = field(repr=False, compare=False)
+    path: Path = Path(".")
+
+    @property
+    def name(self):
+        return self.path.name
+
+    @property
+    def parent(self):
+        return Resource(self.files, self.path.parent)
+
+    def __truediv__(self, part):
+        return Resource(self.files, self.path / part)
+
+    def is_file(self):
+        return self.path in self.files
+
+    def read_bytes(self):
+        try:
+            return self.files[self.path]
+        except KeyError:
+            raise FileNotFoundError(str(self.path)) from None
+
+    def glob(self, pattern):
+        return (Resource(self.files, p) for p in self.files
+                if p.parent == self.path and fnmatchcase(p.name, pattern))
+
+
 def restore(db):
-    # Existing drivers expect Paths. Each instance gets a private temporary tree.
-    tmp = tempfile.TemporaryDirectory(prefix="top2048-")
-    try:
-        for name, digest, data in db.execute("SELECT name,sha256,content FROM topwin_assets"):
-            p = Path(name)
-            if name not in LIBS + LISTS and (
-                p.parent.as_posix() not in FOLDERS or p.suffix.lower() != FOLDERS[p.parent.as_posix()]
-            ):
-                raise ValueError(f"Nom de ressource invalide : {name}")
-            if hashlib.sha256(data).hexdigest() != digest:
-                raise ValueError(f"Ressource altérée : {name}")
-            dest = Path(tmp.name) / p
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(data)
-        return tmp
-    except Exception:
-        tmp.cleanup()
-        raise
+    assets = {}
+    for name, digest, data in db.execute("SELECT name,sha256,content FROM topwin_assets"):
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError(f"Ressource altérée : {name}")
+        assets[Path(name)] = data
+    return Resource(assets)
 
 
 def import_bundle(catalog, source):

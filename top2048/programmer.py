@@ -107,7 +107,12 @@ class Programmer:
 
     @classmethod
     def from_catalog(cls, catalog, devices=None, serial_vcc_mv=None):
-        blib = catalog.resource_directory() / "Blib"
+        return cls.from_resources(catalog.resource_directory(),
+                                  catalog.entries() if devices is None else devices, serial_vcc_mv)
+
+    @classmethod
+    def from_resources(cls, directory, devices, serial_vcc_mv=None):
+        blib = directory / "Blib"
         bitstream = blib / BITSTREAM_NAME
         has_parallel_bitstream = bitstream.is_file()
         flash_assets = {path.name.casefold(): path for path in blib.glob("*") if path.is_file()}
@@ -118,7 +123,7 @@ class Programmer:
             ALIASES["m2751225f1"]: ("ST M27512-25F1", "A15"),
         }
         profiles = {}
-        for device in catalog.entries() if devices is None else devices:
+        for device in devices:
             if device.line is None and device.algorithm == "I2C24":
                 if asset := serial_paths.get("P24"):
                     config = I2C_ADDITIONS[device.reference]
@@ -356,9 +361,7 @@ class Programmer:
                 fields["capacity_bytes"], operations, driver,
                 dip_placement(name, pins, pin_one), basis,
             )
-        result = cls(profiles)
-        result._catalog = catalog  # Keep the private resource tree alive.
-        return result
+        return cls(profiles)
 
     @staticmethod
     def serial_reader(device, paths, vcc_mv):

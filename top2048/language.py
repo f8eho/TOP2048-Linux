@@ -3,6 +3,11 @@ import os
 import locale
 
 ENGLISH = {
+    "Contenu de la base…": "Database contents…",
+    "Base SQLite locale · catalogue, profils électriques, configurations FPGA, "
+    "placements, tests logiques et validations. Les dumps restent séparés.":
+        "Local SQLite database · catalog, electrical profiles, FPGA configurations, "
+        "placements, logic tests and validations. Memory dumps are stored separately.",
     "Fichier": "File", "Opérations": "Operations", "Ouvrir un .bin…": "Open .bin…",
     "Enregistrer le .bin…": "Save .bin…", "Détecter en USB": "Detect USB",
     "Tester SRAM 6264…": "Test 6264 SRAM…", "Tester des portes…": "Test logic…",

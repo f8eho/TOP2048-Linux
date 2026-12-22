@@ -1,13 +1,12 @@
 """Static profile and dispatch data recovered from TopWin En 2.52."""
 
-import json
 from collections import Counter
-from importlib.resources import files
+from .profile_store import documents
 
 from .p27 import recovered_profile as recovered_p27
 
-EXTRACTED = json.loads(files(__package__).joinpath("topwin_profiles.json").read_text(encoding="utf-8"))
-RAW_TABLES = json.loads(files(__package__).joinpath("topwin_raw_profiles.json").read_text(encoding="utf-8"))
+EXTRACTED = documents()["topwin"]
+RAW_TABLES = documents()["topwin_raw"]
 EEPROM28_FIELDS = {
     "AT28C256": ("0x348", "0x350", "0x354", "0x356"),
     "AT28CX": ("0x348", "0x350", "0x354", "0x356"),

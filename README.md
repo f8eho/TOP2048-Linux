@@ -8,7 +8,7 @@ a 6264 SRAM. Programming and erasure are available on selected parts only.
 
 ![Qt device browser](docs/catalog.png)
 
-## Beta 1
+## Beta 2
 
 Use a spare part for initial trials. Check voltage, package, adapter and socket
 orientation before powering a chip. A selectable operation may only have been
@@ -20,7 +20,7 @@ power source during a test.
 On Debian-based systems providing Python 3.10+, python3-pyside6.qtwidgets,
 python3-usb and libusb, install the downloaded package from its directory.
 
-    sudo apt install ./top2048-linux_0.1.0.beta1_all.deb
+    sudo apt install ./top2048-linux_0.1.0.beta2_all.deb
     top2048-gui
 
 Alternatively install the Python package in a virtual environment from source.
@@ -49,8 +49,8 @@ Cmos40.lib and Cmos45.lib for logic tests. To update the import use the CLI.
 
 The application stores the parsed catalog and private resources in
 `~/.local/share/top2048/catalog.sqlite3` (or under XDG_DATA_HOME).
-It checks stored SHA-256 digests before restoring driver files to a private
-temporary directory. This checks integrity, not the origin of the files.
+It checks stored SHA-256 digests before loading resources directly into
+memory. This checks integrity, not the origin of the files.
 Keep your original media. Developer migration reports still require the
 original executable and analysis files.
 
@@ -58,6 +58,6 @@ original executable and analysis files.
 
 Original code © 2026 F8EHO, GPL-3.0-only. See LICENSE. Independent project.
 TopWin executables, FPGA configurations, libraries, diagrams, device lists
-and private memory dumps are not shipped. The three JSON files contain
-technical metadata derived from TopWin 2.52. Their redistribution remains
+and private memory dumps are not shipped. The SQL bootstrap data contains
+technical metadata derived from TopWin 2.52. Its redistribution remains
 under review before any public release. The license covers original code only.

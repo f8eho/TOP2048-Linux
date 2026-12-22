@@ -26,9 +26,27 @@ class AssetTest(unittest.TestCase):
             root = catalog.resource_directory()
             self.assertEqual(catalog.resolve("X2816A").profile, 2)
             self.assertEqual((root / "Blib/demo.bit").read_bytes(), bytes(range(256)))
-            self.assertFalse((root / "TopWinEn.exe").exists())
+            self.assertFalse((root / "TopWinEn.exe").is_file())
             with closing(sqlite3.connect(db)) as con, con:
                 self.assertEqual(con.execute("SELECT COUNT(*) FROM topwin_assets").fetchone()[0], 2)
                 con.execute("UPDATE topwin_assets SET content=X'00'")
             with self.assertRaises(ValueError):
                 Catalog(db).resource_directory()
+
+    def test_profile_tables(self):
+        from top2048.profile_store import load
+        with tempfile.TemporaryDirectory() as work:
+            source = Path(work) / 'device2048.lst'
+            source.write_bytes(b'EEP XICOR X2816A,P2816 2\r\n')
+            catalog = Catalog(Path(work) / "db")
+            catalog.import_files(source)
+            catalog.save_setting('test', 'ok')
+            catalog.import_files(source)
+            self.assertEqual(catalog.setting('test'), 'ok')
+            with closing(catalog.connect()) as db:
+                self.assertEqual(db.execute('SELECT count(*) FROM profiles').fetchone()[0], 665)
+                self.assertEqual(db.execute('SELECT reference FROM devices').fetchone()[0], 'X2816A')
+                self.assertEqual(load(db)['p27']['profiles']['8']['address_max'], 8191)
+                db.execute("UPDATE profiles SET parameters='{}' WHERE algorithm='P27'")
+                with self.assertRaises(ValueError):
+                    load(db)

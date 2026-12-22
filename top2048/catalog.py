@@ -7,8 +7,9 @@ import json
 import os
 import re
 import sqlite3
-import weakref
-from contextlib import closing
+from .profile_store import ensure_profiles
+from . import catalog_index
+from contextlib import closing, nullcontext
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -42,6 +43,15 @@ CREATE TABLE IF NOT EXISTS validations (
     operation TEXT NOT NULL, evidence TEXT NOT NULL,
     PRIMARY KEY (fingerprint, marked_part, operation)
 );
+"""
+CATALOG_VIEWS = """
+CREATE VIEW IF NOT EXISTS devices AS
+ SELECT * FROM source_lines WHERE role='active' AND line IN
+ (SELECT MIN(line) FROM source_lines WHERE role='active' AND kind='entry' GROUP BY fingerprint);
+CREATE VIEW IF NOT EXISTS bitstreams AS
+ SELECT name,sha256,length(content) AS size_bytes,content FROM topwin_assets WHERE name LIKE '%.bit';
+CREATE VIEW IF NOT EXISTS manufacturers AS SELECT DISTINCT manufacturer FROM devices;
+CREATE VIEW IF NOT EXISTS families AS SELECT DISTINCT family,algorithm FROM devices;
 """
 PARSER_VERSION = 2
 
@@ -189,7 +199,8 @@ class Catalog:
             raise ValueError("Le catalogue principal ne contient aucune entrée TopWin reconnue.")
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with closing(self.connect()) as connection:
-            connection.executescript(DATABASE_SCHEMA)
+            connection.executescript(DATABASE_SCHEMA + CATALOG_VIEWS + catalog_index.DDL)
+            ensure_profiles(connection)
             with connection:
                 connection.execute("BEGIN IMMEDIATE")
                 replace_assets(connection, active, lists)
@@ -213,6 +224,7 @@ class Catalog:
                         ((role, line, raw, kind, section, *(fields.get(key) for key in columns))
                          for line, raw, kind, section, fields in rows),
                     )
+                catalog_index.rebuild(connection, self.entries(db=connection))
         self._assets = None
         return self.report()
 
@@ -242,8 +254,8 @@ class Catalog:
                 }
         return result
 
-    def entries(self, role="active", *, include_additions=True):
-        with closing(self.connect()) as connection:
+    def entries(self, role="active", *, include_additions=True, db=None):
+        with (closing(self.connect()) if db is None else nullcontext(db)) as connection:
             rows = connection.execute("""
                 SELECT fingerprint, line, family, manufacturer, reference, algorithm,
                        profile, parameters, unknown, section, raw
@@ -287,8 +299,18 @@ class Catalog:
                 if not db.execute("SELECT 1 FROM sqlite_master WHERE name='topwin_assets'").fetchone():
                     return self.active_source().parent  # pre-beta database
                 self._assets = restore(db)
-                weakref.finalize(self, self._assets.cleanup)
-        return Path(self._assets.name)
+        return self._assets
+
+    def setting(self, key):
+        with closing(self.connect()) as db:
+            if not db.execute("SELECT 1 FROM sqlite_master WHERE name='settings'").fetchone():
+                return None
+            row = db.execute("SELECT value FROM settings WHERE key=?", (key,)).fetchone()
+            return row[0] if row else None
+
+    def save_setting(self, key, value):
+        with closing(self.connect()) as db, db:
+            db.execute("INSERT OR REPLACE INTO settings VALUES (?,?)", (key, value))
 
     def active_source(self):
         with closing(self.connect()) as connection:
@@ -331,6 +353,13 @@ class Catalog:
                 if connection.execute(
                     "SELECT 1 FROM sqlite_master WHERE name = 'sources'"
                 ).fetchone():
+                    ensure_profiles(connection)
+                    if not connection.execute("SELECT 1 FROM schema_version WHERE component='device_index' AND version=1").fetchone():
+                        if connection.execute("SELECT 1 FROM sqlite_master WHERE name='topwin_assets'").fetchone():
+                            connection.executescript(CATALOG_VIEWS + catalog_index.DDL)
+                            with connection:
+                                connection.execute("BEGIN IMMEDIATE")
+                                catalog_index.rebuild(connection, self.entries(db=connection))
                     sources = {row["role"]: row for row in connection.execute("SELECT * FROM sources")}
                     if "active" in sources:
                         if all(row["parser_version"] == PARSER_VERSION for row in sources.values()):

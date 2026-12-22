@@ -78,7 +78,7 @@ def library_records(data):
 def scan_gate_profiles(directory):
     """Recense les profils natifs et les enregistrements avec vecteurs de TopWin."""
     profiles = dict(NATIVE_GATE_PROFILES)
-    base = Path(directory)
+    base = (Path(directory) if isinstance(directory, str) else directory)
     for library, digest in LIBRARY_HASHES.items():
         data = (base / library).read_bytes()
         if hashlib.sha256(data).hexdigest() != digest:
@@ -291,7 +291,7 @@ def parse_record(raws):
 def load_gate_record(directory, profile):
     if profile == NATIVE_GATE_PROFILES["74120N"]:
         return sn74120_record()
-    data = (Path(directory) / profile.library).read_bytes()
+    data = ((Path(directory) if isinstance(directory, str) else directory) / profile.library).read_bytes()
     if hashlib.sha256(data).hexdigest() != LIBRARY_HASHES[profile.library]:
         raise ProgrammerError(f"Bibliothèque logique non reconnue. Utiliser le {profile.library} d’origine.")
     # 0x443BE0: ID terminated by NUL, vector count at +5, 9 bytes per vector after the 7-byte header.
@@ -390,7 +390,7 @@ def test_gates(directory, profile, *, plan=False, zif_empty=False, vector_number
     else:
         steps = ((vector_number, record.entries[vector_number - 1]),)
     settle_seconds = max(hold_seconds, record.settle_seconds)
-    bitstream = Path(directory) / "Blib" / BITSTREAM
+    bitstream = (Path(directory) if isinstance(directory, str) else directory) / "Blib" / BITSTREAM
     frames = list(fpga_frames(bitstream.read_bytes(), name=BITSTREAM, sha256=BITSTREAM_SHA256))
     failures = []
     with open_top_usb() as connection:

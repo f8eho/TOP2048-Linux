@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "top2048"
-version = "0.1.0b1"
+version = "0.1.0b2"
 license = "GPL-3.0-only"
 description = "Catalogue et outils Linux pour le programmateur TOP2048"
 readme = "README.md"
@@ -16,10 +16,10 @@ usb = ["pyusb"]
 
 [project.scripts]
 top2048 = "top2048.__main__:main"
-top2048-gui = "top2048.gui:main"
+top2048-gui = "top2048.__main__:gui_main"
 
 [tool.setuptools]
 packages = ["top2048"]
 
 [tool.setuptools.package-data]
-top2048 = ["p27_profiles.json", "topwin_profiles.json", "topwin_raw_profiles.json"]
+top2048 = ["profiles.sql"]

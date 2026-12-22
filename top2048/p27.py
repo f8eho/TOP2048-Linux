@@ -1,11 +1,10 @@
 """Éléments P27 reconstitués à partir de TopWin En 2.52."""
 
 import hashlib
-import json
 import time
 from collections import Counter
 from contextlib import contextmanager
-from importlib.resources import files
+from .profile_store import documents
 from pathlib import Path
 
 from .usb_transport import ProgrammerError, open_top_usb
@@ -18,7 +17,7 @@ FPGA_TRANSFER_INTERVAL_SECONDS = 0.005
 READ_SETTLE_SECONDS = 0.5
 P27_BLOCK_SIZE = 1024
 P27_ADDRESS_PINS = (31, 30, 27, 29, 8, 32, 33, 7, 6, 34, 35, 5)
-P27_TABLE = json.loads(files(__package__).joinpath("p27_profiles.json").read_text(encoding="utf-8"))
+P27_TABLE = documents()["p27"]
 P27_PROFILES = {int(number): record for number, record in P27_TABLE["profiles"].items()}
 P27_8 = P27_PROFILES[8]
 P27_14 = P27_PROFILES[14]

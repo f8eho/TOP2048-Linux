@@ -146,8 +146,11 @@ class MainWindow(QMainWindow):
         self.operation = None
         self.buttons = {}
         self.file_actions = []
-        self.setWindowTitle("TOP2048-Linux · β1")
+        self.setWindowTitle("TOP2048-Linux · β2")
         self.resize(1180, 670)
+        geometry = catalog.setting("window_geometry")
+        if geometry:
+            self.restoreGeometry(bytes.fromhex(geometry))
         self.make_toolbar()
         self.make_content()
         self.buffer.dataChanged.connect(self.buffer_edited)
@@ -156,6 +159,7 @@ class MainWindow(QMainWindow):
 
     def make_toolbar(self):
         file_menu = self.menuBar().addMenu(tr("Fichier"))
+        file_menu.addAction(tr("Contenu de la base…"), self.show_database)
         toolbar = self.addToolBar(tr("Opérations"))
         toolbar.setMovable(False)
         for label, shortcut, callback in (
@@ -179,6 +183,11 @@ class MainWindow(QMainWindow):
             action = toolbar.addAction(label)
             action.triggered.connect(lambda checked=False, name=operation: self.run_operation(name))
             self.buttons[operation] = action
+
+    def show_database(self):
+        message = tr("Base SQLite locale · catalogue, profils électriques, configurations FPGA, "
+                     "placements, tests logiques et validations. Les dumps restent séparés.")
+        QMessageBox.information(self, "TOP2048-Linux · SQLite", f"{message}\n\n{self.catalog.path}")
 
     def make_content(self):
         split = QSplitter()
@@ -414,7 +423,11 @@ class MainWindow(QMainWindow):
         if not name:
             return
         for directory in self.placement_directories:
-            picture = QPixmap(str(directory / name))
+            image = directory / name
+            if not image.is_file():
+                continue
+            picture = QPixmap()
+            picture.loadFromData(image.read_bytes())
             if picture.isNull():
                 continue
             self.placement_picture.setPixmap(picture.scaled(picture.size() * 2))
@@ -645,6 +658,10 @@ class MainWindow(QMainWindow):
         elif not self.discard_buffer():
             event.ignore()
         else:
+            try:
+                self.catalog.save_setting("window_geometry", bytes(self.saveGeometry()).hex())
+            except sqlite3.Error as error:
+                self.note(str(error))
             event.accept()
 
 
