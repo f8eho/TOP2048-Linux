@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sqlite3
+import tempfile
 from .profile_store import ensure_profiles
 from . import catalog_index
 from contextlib import closing, nullcontext
@@ -371,6 +372,24 @@ class Catalog:
         original = CHECKOUT / "topwinen"
         active = original / "device2048.lst"
         backup = original / "BACKUP/device2048.lst"
-        if not active.is_file():
-            raise ValueError("Importer device2048.lst avec la commande import-catalog.")
-        self.import_files(active, backup if backup.is_file() else None)
+        if active.is_file():
+            self.import_files(active, backup if backup.is_file() else None)
+            return
+        starter = Path(__file__).with_name("starter.db")
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        if not self.path.exists():
+            # Publish the completed copy atomically without replacing a concurrent import.
+            with tempfile.NamedTemporaryFile(dir=self.path.parent) as tmp:
+                tmp.write(starter.read_bytes())
+                tmp.flush()
+                try:
+                    os.link(tmp.name, self.path)
+                except FileExistsError:
+                    pass
+        with closing(self.connect()) as db:
+            if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table'").fetchone():
+                with closing(sqlite3.connect(starter.resolve().as_uri() + "?mode=ro", uri=True)) as src:
+                    src.backup(db)
+            elif not db.execute("SELECT 1 FROM sqlite_master WHERE name='sources'").fetchone() or not db.execute(
+                    "SELECT 1 FROM sources WHERE role='active'").fetchone():
+                raise ValueError("Base existante sans catalogue actif. Utiliser import-catalog.")

@@ -1,3 +1,4 @@
+from unittest.mock import patch
 from contextlib import closing
 import sqlite3
 import tempfile
@@ -50,3 +51,17 @@ class AssetTest(unittest.TestCase):
                 db.execute("UPDATE profiles SET parameters='{}' WHERE algorithm='P27'")
                 with self.assertRaises(ValueError):
                     load(db)
+
+    def test_bundled_catalog(self):
+        with tempfile.TemporaryDirectory() as work, patch("top2048.catalog.CHECKOUT", Path(work)):
+            catalog = Catalog(Path(work) / "new/catalog.sqlite3")
+            catalog.initialize()
+            self.assertEqual(len(catalog.entries()), 3162)
+            self.assertEqual(catalog.resolve("X2816A").profile, 2)
+            catalog.save_setting('test', 'keep')
+            catalog.initialize()
+            self.assertEqual(catalog.setting('test'), 'keep')
+            with closing(catalog.connect()) as db:
+                self.assertEqual(db.execute("SELECT name FROM topwin_assets").fetchone()[0], 'device2048.lst')
+                self.assertEqual(db.execute('SELECT count(*) FROM topwin_assets').fetchone()[0], 1)
+                self.assertEqual(db.execute('SELECT count(*) FROM validations').fetchone()[0], 0)

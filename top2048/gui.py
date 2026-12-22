@@ -160,6 +160,8 @@ class MainWindow(QMainWindow):
     def make_toolbar(self):
         file_menu = self.menuBar().addMenu(tr("Fichier"))
         file_menu.addAction(tr("Contenu de la base…"), self.show_database)
+        self.import_action = file_menu.addAction(tr("Importer les ressources TopWin…"))
+        self.import_action.triggered.connect(self.import_resources)
         toolbar = self.addToolBar(tr("Opérations"))
         toolbar.setMovable(False)
         for label, shortcut, callback in (
@@ -183,6 +185,36 @@ class MainWindow(QMainWindow):
             action = toolbar.addAction(label)
             action.triggered.connect(lambda checked=False, name=operation: self.run_operation(name))
             self.buttons[operation] = action
+
+    def import_resources(self):
+        from .assets import import_bundle
+        if self.task is not None:
+            return
+        filename, _ = QFileDialog.getOpenFileName(self, "TopWin", "", "TopWin (device2048.lst *.zip)")
+        if not filename:
+            return
+        if QMessageBox.question(self, "TopWin", tr("Remplacer le catalogue et les ressources TopWin ?"),
+                                QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+                                QMessageBox.StandardButton.No) != QMessageBox.StandardButton.Yes:
+            return
+        try:
+            import_bundle(self.catalog, Path(filename))
+        except (ValueError, OSError, sqlite3.Error) as error:
+            self.show_error(str(error))
+            return
+        self.devices = self.catalog.entries()
+        self.programmer = Programmer.from_catalog(self.catalog, self.devices)
+        root = self.catalog.resource_directory()
+        self.placement_directories = (root / "v3.50/place", root / "place")
+        for combo, values in ((self.family, {d.category for d in self.devices}),
+                              (self.manufacturer, {d.manufacturer for d in self.devices})):
+            first = combo.itemText(0)
+            combo.blockSignals(True)
+            combo.clear()
+            combo.addItems([first, *sorted(values)])
+            combo.blockSignals(False)
+        self.refresh_catalog()
+        self.note(tr("Catalogue local"))
 
     def show_database(self):
         message = tr("Base SQLite locale · catalogue, profils électriques, configurations FPGA, "
@@ -505,6 +537,7 @@ class MainWindow(QMainWindow):
         self.task.signals.progress.connect(self.note, Qt.ConnectionType.QueuedConnection)
         self.task.signals.finished.connect(self.finished, Qt.ConnectionType.QueuedConnection)
         self.task.signals.failed.connect(self.failed, Qt.ConnectionType.QueuedConnection)
+        self.import_action.setEnabled(self.task is None)
         self.usb_action.setEnabled(False)
         self.logic_action.setEnabled(False)
         self.ram_action.setEnabled(False)
@@ -518,6 +551,7 @@ class MainWindow(QMainWindow):
     def end_task(self):
         self.task = None
         self.operation = None
+        self.import_action.setEnabled(self.task is None)
         self.usb_action.setEnabled(True)
         self.logic_action.setEnabled(True)
         self.ram_action.setEnabled(True)
@@ -668,25 +702,10 @@ class MainWindow(QMainWindow):
 def launch(catalog):
     app = QApplication([])
     app.setApplicationName("TOP2048-Linux")
-    from .assets import import_bundle
-    try:
-        catalog.initialize()
-    except ValueError:
-        while True:
-            filename, _ = QFileDialog.getOpenFileName(
-                None, "TOP2048-Linux · Importer TopWin / Import TopWin", "",
-                "TopWin (device2048.lst *.zip)")
-            if not filename:
-                return 0
-            try:
-                import_bundle(catalog, Path(filename))
-                break
-            except (ValueError, OSError, RuntimeError) as error:
-                QMessageBox.warning(None, "TopWin", str(error))
-    root = catalog.resource_directory()
-    if not (root / "Blib/top2003.bit").is_file():
-        QMessageBox.warning(None, "TopWin", "Blib/top2003.bit absent · USB partiel / limited USB support")
+    catalog.initialize()
     window = MainWindow(catalog)
+    if not (catalog.resource_directory() / "Blib/top2003.bit").is_file():
+        window.note(tr("Catalogue intégré · pour le matériel, utiliser Fichier → Importer les ressources TopWin…"))
     window.show()
     return app.exec()
 

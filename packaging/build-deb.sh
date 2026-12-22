@@ -5,7 +5,7 @@ dest=$(mktemp -d)
 trap 'rm -rf "$dest"' EXIT
 pkg="$dest/usr/lib/python3/dist-packages/top2048"
 mkdir -p "$pkg" "$dest/DEBIAN" "$dest/usr/bin" "$dest/usr/share/doc/top2048-linux" dist
-cp top2048/*.py top2048/profiles.sql "$pkg/"
+cp top2048/*.py top2048/profiles.sql top2048/starter.db "$pkg/"
 install -Dm644 packaging/70-top2048.rules "$dest/usr/lib/udev/rules.d/70-top2048.rules"
 install -Dm644 packaging/top2048.desktop "$dest/usr/share/applications/top2048.desktop"
 install -Dm644 packaging/top2048.svg "$dest/usr/share/icons/hicolor/scalable/apps/top2048.svg"

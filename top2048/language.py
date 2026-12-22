@@ -3,6 +3,10 @@ import os
 import locale
 
 ENGLISH = {
+    "Importer les ressources TopWin…": "Import TopWin resources…",
+    "Remplacer le catalogue et les ressources TopWin ?": "Replace the catalog and TopWin resources?",
+    "Catalogue intégré · pour le matériel, utiliser Fichier → Importer les ressources TopWin…":
+        "Built-in catalog · for hardware support use File → Import TopWin resources…",
     "Contenu de la base…": "Database contents…",
     "Base SQLite locale · catalogue, profils électriques, configurations FPGA, "
     "placements, tests logiques et validations. Les dumps restent séparés.":

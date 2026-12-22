@@ -22,4 +22,4 @@ top2048-gui = "top2048.__main__:gui_main"
 packages = ["top2048"]
 
 [tool.setuptools.package-data]
-top2048 = ["profiles.sql"]
+top2048 = ["profiles.sql", "starter.db"]
