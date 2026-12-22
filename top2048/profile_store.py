@@ -46,8 +46,16 @@ def ensure_profiles(db):
                 db.execute(statement)
         for table in TABLES:
             db.execute(f'DELETE FROM {table}')
-        for line in Path(__file__).with_name('profiles.sql').read_text(encoding='utf8').splitlines():
-            db.execute(line)
+        seed = Path(__file__).with_name('starter.db')
+        if seed.exists():
+            with closing(sqlite3.connect(seed.resolve().as_uri() + '?mode=ro', uri=True)) as src:
+                for table in TABLES:
+                    rows = src.execute(f'SELECT * FROM {table} ORDER BY rowid')
+                    marks = ','.join('?' for _ in rows.description)
+                    db.executemany(f'INSERT INTO {table} VALUES ({marks})', rows)
+        else:  # Building the distribution database from the developer reports.
+            for line in Path(__file__).with_name('profiles.sql').read_text(encoding='utf8').splitlines():
+                db.execute(line)
         check(db)
         db.execute("INSERT OR REPLACE INTO schema_version VALUES ('profiles', ?)", (VERSION,))
 
@@ -82,8 +90,10 @@ def load(db):
 def documents():
     global _selected
     if _selected is None:
-        with closing(sqlite3.connect(':memory:')) as db:
-            ensure_profiles(db)
+        seed = Path(__file__).with_name('starter.db')
+        with closing(sqlite3.connect(seed.resolve().as_uri() + '?mode=ro' if seed.is_file() else ':memory:', uri=True)) as db:
+            if not seed.is_file():
+                ensure_profiles(db)
             _selected = load(db)
     return _selected
 EXPECTED = '18f4a0576047c377533031cb3d68906769252355cd855739c890e4a134adc587'

@@ -350,7 +350,7 @@ class Catalog:
 
     def _upgrade_bundled_assets(self, db):
         # Only the previous bundled catalog, never a user import.
-        if db.execute("SELECT 1 FROM topwin_assets WHERE name LIKE '%.bit' LIMIT 1").fetchone():
+        if db.execute("SELECT COUNT(*) FROM topwin_assets").fetchone()[0] >= 605:
             return
         starter = Path(__file__).with_name("starter.db")
         with closing(sqlite3.connect(starter.resolve().as_uri() + "?mode=ro", uri=True)) as seed:
@@ -361,7 +361,12 @@ class Catalog:
                                   ("embedded:device2048.lst", digest)).fetchone():
                     return
                 db.executemany("INSERT OR IGNORE INTO topwin_assets VALUES (?,?,?)",
-                               seed.execute("SELECT name,sha256,content FROM bitstreams"))
+                               seed.execute("SELECT name,sha256,content FROM topwin_assets"))
+                if not db.execute("SELECT 1 FROM sources WHERE role='backup'").fetchone():
+                    db.execute("INSERT INTO sources VALUES (?,?,?,?)",
+                               seed.execute("SELECT * FROM sources WHERE role='backup'").fetchone())
+                    db.executemany("INSERT INTO source_lines VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                                   seed.execute("SELECT * FROM source_lines WHERE role='backup'"))
                 catalog_index.rebuild(db, self.entries(db=db))
         self._assets = None
 
@@ -388,12 +393,6 @@ class Catalog:
                         if all(path.is_file() for path in paths.values()):
                             self.import_files(paths["active"], paths.get("backup"))
                         return
-        original = CHECKOUT / "topwinen"
-        active = original / "device2048.lst"
-        backup = original / "BACKUP/device2048.lst"
-        if active.is_file():
-            self.import_files(active, backup if backup.is_file() else None)
-            return
         starter = Path(__file__).with_name("starter.db")
         self.path.parent.mkdir(parents=True, exist_ok=True)
         if not self.path.exists():

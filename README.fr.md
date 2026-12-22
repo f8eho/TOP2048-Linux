@@ -18,27 +18,18 @@ Pour une installation Python, suivre le [guide](README.md).
 
 ## Premier démarrage
 
-Le catalogue 2.52 et les 556 fichiers FPGA sont intégrés dans SQLite.
-Aucune installation de TopWin ni aucun import ne sont requis. Rechercher
-`X2816A` dans le catalogue. Brancher le TOP2048 avec le support ZIF vide,
-puis cliquer sur **Détecter en USB**.
+**TOP2048-Linux est livré avec une base SQLite complète, prête à l’emploi.**
+Elle contient 3 162 références, 665 profils matériels, 556 configurations FPGA,
+trois bibliothèques logiques avec 3 974 vecteurs de test et 44 illustrations
+de placement. Aucune installation de TopWin, aucun téléchargement ni aucun
+import ne sont nécessaires.
 
-### Bibliothèques logiques et illustrations facultatives
+Rechercher `X2816A` dans le catalogue. Brancher le TOP2048 avec le support
+ZIF vide, puis cliquer sur **Détecter en USB**.
 
-Pour les ajouter, choisir **Fichier → Importer les ressources TopWin…** et
-sélectionner `device2048.lst` dans un dossier TopWin En 2.52 ou 3.50 complet,
-ou un ZIP de ce dossier. Conserver `Blib/`, `place/`, `Ttl74.lib`,
-`Cmos40.lib` et `Cmos45.lib` à côté du fichier.
-
-**L’import remplace le catalogue et les ressources matérielles.** Importer
-une liste seule retire les configurations FPGA de la base personnelle.
-Avant tout remplacement, fermer Qt et sauvegarder le fichier dont le chemin
-figure dans **Fichier → Contenu de la base…**. En ligne de commande,
-utiliser `top2048 import-catalog /chemin/vers/TopWin`.
-
-SQLite conserve les lignes dans source_lines et les fichiers dans topwin_assets
-avec leur chemin relatif, leur empreinte SHA-256 et leurs octets d’origine.
-La base personnelle contient des ressources du fabricant. Ne pas la partager.
+L’application utilise une copie de la base fournie pour enregistrer les
+réglages et les résultats d’essais locaux. **Fichier → Contenu de la base…**
+indique son emplacement.
 
 ## Avant de brancher une puce
 

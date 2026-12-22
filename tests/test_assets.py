@@ -56,6 +56,7 @@ class AssetTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work, patch("top2048.catalog.CHECKOUT", Path(work)):
             catalog = Catalog(Path(work) / "new/catalog.sqlite3")
             catalog.initialize()
+            self.assertEqual(catalog.path.read_bytes(), Path(__file__).resolve().parents[1].joinpath("top2048/starter.db").read_bytes())
             self.assertEqual(len(catalog.entries()), 3162)
             self.assertEqual(catalog.resolve("X2816A").profile, 2)
             catalog.save_setting('test', 'keep')
@@ -63,9 +64,11 @@ class AssetTest(unittest.TestCase):
             self.assertEqual(catalog.setting('test'), 'keep')
             with closing(catalog.connect()) as db:
                 self.assertEqual(db.execute('SELECT count(*) FROM bitstreams').fetchone()[0], 556)
-                self.assertEqual(db.execute('SELECT count(*) FROM topwin_assets').fetchone()[0], 557)
+                self.assertEqual(db.execute('SELECT count(*) FROM topwin_assets').fetchone()[0], 605)
+                self.assertEqual(db.execute("SELECT count(*) FROM logic_vectors").fetchone()[0], 3974)
                 self.assertEqual(db.execute('SELECT count(*) FROM validations').fetchone()[0], 0)
-                db.execute("DELETE FROM topwin_assets WHERE name LIKE '%.bit'")
+                db.execute("DELETE FROM topwin_assets WHERE name!='device2048.lst'")
+                db.execute("DELETE FROM sources WHERE role='backup'")
                 db.commit()
             catalog.initialize()
             self.assertEqual(catalog.setting('test'), 'keep')

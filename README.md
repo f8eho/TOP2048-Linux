@@ -37,42 +37,29 @@ or source install, install the rule from this repository and reconnect the devic
 
 ## First start
 
-**No TopWin installation or manual import is required to get started.**
-On first launch, TOP2048-Linux creates a personal SQLite database from the
-bundled TopWin En 2.52 catalog and 556 FPGA configuration files. You can
-browse 3,162 entries offline. The USB drivers load FPGA data directly from
-SQLite and check its SHA-256 digest before use.
+**TOP2048-Linux ships with a complete, ready-to-use SQLite database.**
+It includes 3,162 device entries, 665 hardware profiles, 556 FPGA configurations,
+three logic libraries with 3,974 test vectors and 44 placement diagrams.
+No TopWin installation, download or import is required.
 
 1. Launch `top2048-gui` and search for a device, for example `X2816A`.
 2. Connect the TOP2048 with the ZIF socket empty. Choose **Detect USB**.
 3. Before inserting a chip, check the exact part, package, adapter, orientation
    and supply voltage. Use a spare chip for the first trial.
 
-The CLI equivalents for catalog lookup and USB detection are
+For command-line access, try
 
     top2048 list X2816A
     top2048 info X2816A
+    top2048 logic-list
     top2048 probe
 
-### Optional logic tests and placement diagrams
-
-To add TopWin logic vectors or placement images, choose **File → Import TopWin
-resources…**. Select `device2048.lst` in a trusted, extracted TopWin En 2.52
-or 3.50 folder, or select a ZIP of that folder. Keep `Blib/`, `place/`,
-`Ttl74.lib`, `Cmos40.lib` and `Cmos45.lib` alongside the list.
-
-**Import replaces the active catalog and hardware resources.** A list alone
-will remove the bundled FPGA files from your personal database. Close the
-application and back up the database before replacing its contents.
-The default location is `~/.local/share/top2048/catalog.sqlite3`, or
-`$XDG_DATA_HOME/top2048/catalog.sqlite3` if set. The CLI import command is
-
-    top2048 import-catalog /path/to/TopWin
+The application uses a writable copy of the supplied database to save local
+settings and test records. **File → Database contents…** shows its location.
 
 ## License and scope
 
 Original code © 2026 F8EHO, GPL-3.0-only. See LICENSE. Independent project.
-TopWin executables, logic libraries, diagrams
-and private memory dumps are not shipped. The starter database contains device2048.lst, parsed catalog rows and FPGA configurations. The SQL bootstrap data contains
-technical metadata derived from TopWin 2.52. Its redistribution remains
-under review before any public release. The license covers original code only.
+TopWin executables and private memory dumps are not shipped.
+The database includes technical metadata derived from TopWin 2.52.
+The license covers original code only.
