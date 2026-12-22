@@ -1,0 +1,2 @@
+# TOP Programmer (identifiant partagé par la gamme, voir topwin.inf).
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2471", ATTR{idProduct}=="0853", TAG+="uaccess"

@@ -1,0 +1,4810 @@
+{
+  "executable_sha256": "ad7ba2914020125779b577ef9e0fb361cbc47d2a96cd8363348f24b715ecba7b",
+  "dispatch_va": "0x408334",
+  "dispatch": {
+    "ACTRANS25": [
+      {
+        "compare_va": "0x40BB90",
+        "constructor_va": "0x52FED8",
+        "selector_va": "0x5300AC"
+      }
+    ],
+    "AK64SCI": [
+      {
+        "compare_va": "0x40C79A",
+        "constructor_va": "0x55B3D8",
+        "selector_va": "0x55B5A8"
+      }
+    ],
+    "AMD29f040": [
+      {
+        "compare_va": "0x40C0CC",
+        "constructor_va": "0x51DC54",
+        "selector_va": "0x51DDA0"
+      }
+    ],
+    "AMI22CV10": [
+      {
+        "compare_va": "0x409BA2",
+        "constructor_va": "0x47066C",
+        "selector_va": "0x4707AC"
+      }
+    ],
+    "AT25SPI": [
+      {
+        "compare_va": "0x40BB0A",
+        "constructor_va": "0x503848",
+        "selector_va": "0x503A18"
+      }
+    ],
+    "AT28C256": [
+      {
+        "compare_va": "0x40A7AC",
+        "constructor_va": "0x4AAFE8",
+        "selector_va": "0x4AB120"
+      }
+    ],
+    "AT28CX": [
+      {
+        "compare_va": "0x408D60",
+        "constructor_va": "0x4289C0",
+        "selector_va": "0x428AF4"
+      }
+    ],
+    "AT29C256": [
+      {
+        "compare_va": "0x408CE3",
+        "constructor_va": "0x4617AC",
+        "selector_va": "0x4618E0"
+      }
+    ],
+    "AT29CX": [
+      {
+        "compare_va": "0x408C66",
+        "constructor_va": "0x44FBBC",
+        "selector_va": "0x44FCF0"
+      }
+    ],
+    "AT49F": [
+      {
+        "compare_va": "0x408590",
+        "constructor_va": "0x44ACAC",
+        "selector_va": "0x44ADF0"
+      }
+    ],
+    "AT89C51RD2": [
+      {
+        "compare_va": "0x40B43C",
+        "constructor_va": "0x55377C",
+        "selector_va": "0x5539B4"
+      }
+    ],
+    "AT89S5X": [
+      {
+        "compare_va": "0x40B330",
+        "constructor_va": "0x4DB094",
+        "selector_va": "0x4DB2B4"
+      }
+    ],
+    "AT89S8253": [
+      {
+        "compare_va": "0x40C8A6",
+        "constructor_va": "0x55CB34",
+        "selector_va": "0x55CD38"
+      }
+    ],
+    "AT89X8252": [
+      {
+        "compare_va": "0x409D34",
+        "constructor_va": "0x47A51C",
+        "selector_va": "0x47A71C"
+      }
+    ],
+    "AT90S": [
+      {
+        "compare_va": "0x40A8B8",
+        "constructor_va": "0x4184A4",
+        "selector_va": "0x4185D8"
+      }
+    ],
+    "AT90S2323": [
+      {
+        "compare_va": "0x40AF86",
+        "constructor_va": "0x4C148C",
+        "selector_va": "0x4C1664"
+      }
+    ],
+    "AT90S2323HI": [
+      {
+        "compare_va": "0x40B00C",
+        "constructor_va": "0x529FD8",
+        "selector_va": "0x52A1AC"
+      }
+    ],
+    "AT90S2333": [
+      {
+        "compare_va": "0x40AAD0",
+        "constructor_va": "0x4B2AA4",
+        "selector_va": "0x4B2BE0"
+      }
+    ],
+    "AT90S8515": [
+      {
+        "compare_va": "0x40A93E",
+        "constructor_va": "0x46AD24",
+        "selector_va": "0x46AE60"
+      }
+    ],
+    "AT90S8515S": [
+      {
+        "compare_va": "0x40A9C4",
+        "constructor_va": "0x544904",
+        "selector_va": "0x544A48"
+      }
+    ],
+    "AT90S8535": [
+      {
+        "compare_va": "0x40AA4A",
+        "constructor_va": "0x4AD780",
+        "selector_va": "0x4AD8BC"
+      }
+    ],
+    "ATMEGA161": [
+      {
+        "compare_va": "0x40AF00",
+        "constructor_va": "0x4BE53C",
+        "selector_va": "0x4BE678"
+      }
+    ],
+    "ATMEGA162": [
+      {
+        "compare_va": "0x40AE7A",
+        "constructor_va": "0x5129F0",
+        "selector_va": "0x512B2C"
+      }
+    ],
+    "ATMEGA163": [
+      {
+        "compare_va": "0x40ADF4",
+        "constructor_va": "0x4BB5A8",
+        "selector_va": "0x4BB6E4"
+      }
+    ],
+    "ATMEGA48": [
+      {
+        "compare_va": "0x40AD6E",
+        "constructor_va": "0x550424",
+        "selector_va": "0x5504D8"
+      }
+    ],
+    "ATMEGAX": [
+      {
+        "compare_va": "0x40ACE8",
+        "constructor_va": "0x4B7E48",
+        "selector_va": "0x4B7F7C"
+      }
+    ],
+    "ATTINY1": [
+      {
+        "compare_va": "0x40ABDC",
+        "constructor_va": "0x4C3C9C",
+        "selector_va": "0x4C3E6C"
+      }
+    ],
+    "ATTINY2": [
+      {
+        "compare_va": "0x40AC62",
+        "constructor_va": "0x4C696C",
+        "selector_va": "0x4C6B3C"
+      }
+    ],
+    "ATTINY2313": [
+      {
+        "compare_va": "0x40C68E",
+        "constructor_va": "0x5582DC",
+        "selector_va": "0x55842C"
+      }
+    ],
+    "ATTINY28": [
+      {
+        "compare_va": "0x40AB56",
+        "constructor_va": "0x4B5650",
+        "selector_va": "0x4B5788"
+      }
+    ],
+    "BR90": [
+      {
+        "compare_va": "0x40C820",
+        "constructor_va": "0x55F2E4",
+        "selector_va": "0x55F4B4"
+      }
+    ],
+    "CR80PX00": [
+      {
+        "compare_va": "0x40A6A0",
+        "constructor_va": "0x4A568C",
+        "selector_va": "0x4A69F4"
+      }
+    ],
+    "DS87C520": [
+      {
+        "compare_va": "0x40C2E4",
+        "constructor_va": "0x537184",
+        "selector_va": "0x537374"
+      }
+    ],
+    "DS89C4X0": [
+      {
+        "compare_va": "0x40C25E",
+        "constructor_va": "0x539594",
+        "selector_va": "0x539788"
+      }
+    ],
+    "DSRAM": [
+      {
+        "compare_va": "0x40987E",
+        "constructor_va": "0x45F65C",
+        "selector_va": "0x45F794"
+      }
+    ],
+    "EMC78P153": [
+      {
+        "compare_va": "0x40BF3A",
+        "constructor_va": "0x515F1C",
+        "selector_va": "0x516168"
+      }
+    ],
+    "EMC78P156E": [
+      {
+        "compare_va": "0x409666",
+        "constructor_va": "0x457A7C",
+        "selector_va": "0x457D18"
+      }
+    ],
+    "EMC78P447": [
+      {
+        "compare_va": "0x4096EC",
+        "constructor_va": "0x45A0FC",
+        "selector_va": "0x45A3A8"
+      }
+    ],
+    "EMC78P451": [
+      {
+        "compare_va": "0x409772",
+        "constructor_va": "0x5425D8",
+        "selector_va": "0x54280C"
+      }
+    ],
+    "EMC78P458": [
+      {
+        "compare_va": "0x40BFC0",
+        "constructor_va": "0x5184B4",
+        "selector_va": "0x5187B8"
+      }
+    ],
+    "EMTC29SF002": [
+      {
+        "compare_va": "0x40C476",
+        "constructor_va": "0x5646F0",
+        "selector_va": "0x564830"
+      }
+    ],
+    "F640": [
+      {
+        "compare_va": "0x40B86C",
+        "constructor_va": "0x4F0EF0",
+        "selector_va": "0x4F10EC"
+      }
+    ],
+    "GAL3M": [
+      {
+        "compare_va": "0x408ED7",
+        "constructor_va": "0x430A28",
+        "selector_va": "0x430B58"
+      }
+    ],
+    "HN29AND": [
+      {
+        "compare_va": "0x40BA84",
+        "constructor_va": "0x50131C",
+        "selector_va": "0x501464"
+      }
+    ],
+    "HTOTP": [
+      {
+        "compare_va": "0x40C1D8",
+        "constructor_va": "0x5347AC",
+        "selector_va": "0x535708"
+      }
+    ],
+    "I27CX": [
+      {
+        "compare_va": "0x40B978",
+        "constructor_va": "0x4F9F70",
+        "selector_va": "0x4FA16C"
+      }
+    ],
+    "I82802": [
+      {
+        "compare_va": "0x40A832",
+        "constructor_va": "0x4B046C",
+        "selector_va": "0x4B05B0"
+      }
+    ],
+    "ICTEST": [
+      {
+        "compare_va": "0x408513",
+        "constructor_va": "0x443718",
+        "selector_va": "0x443794"
+      }
+    ],
+    "IS89C52": [
+      {
+        "compare_va": "0x40B092",
+        "constructor_va": "0x4C9660",
+        "selector_va": "0x4C986C"
+      }
+    ],
+    "MDT2000": [
+      {
+        "compare_va": "0x4093C8",
+        "constructor_va": "0x44054C",
+        "selector_va": "0x4408AC"
+      }
+    ],
+    "MDT2051": [
+      {
+        "compare_va": "0x40944E",
+        "constructor_va": "0x45277C",
+        "selector_va": "0x452AC0"
+      }
+    ],
+    "MSU2958": [
+      {
+        "compare_va": "0x40998A",
+        "constructor_va": "0x466534",
+        "selector_va": "0x466798"
+      }
+    ],
+    "MSU2964": [
+      {
+        "compare_va": "0x409A96",
+        "constructor_va": "0x4688D4",
+        "selector_va": "0x468B30"
+      }
+    ],
+    "MX29F": [
+      {
+        "compare_va": "0x408AEF",
+        "constructor_va": "0x42D598",
+        "selector_va": "0x42D6E0"
+      }
+    ],
+    "MX29X161X": [
+      {
+        "compare_va": "0x40B8F2",
+        "constructor_va": "0x4F76AC",
+        "selector_va": "0x4F77F4"
+      }
+    ],
+    "P12C508": [
+      {
+        "compare_va": "0x4095E0",
+        "constructor_va": "0x4556F8",
+        "selector_va": "0x455958"
+      }
+    ],
+    "P12F508": [
+      {
+        "compare_va": "0x40C4FC",
+        "constructor_va": "0x54B018",
+        "selector_va": "0x54B278"
+      }
+    ],
+    "P16C505": [
+      {
+        "compare_va": "0x40B548",
+        "constructor_va": "0x4E2FC8",
+        "selector_va": "0x4E329C"
+      }
+    ],
+    "P16C54": [
+      {
+        "compare_va": "0x40904E",
+        "constructor_va": "0x4390A4",
+        "selector_va": "0x43939C"
+      }
+    ],
+    "P16C57": [
+      {
+        "compare_va": "0x4090CB",
+        "constructor_va": "0x4A2FBC",
+        "selector_va": "0x4A32B4"
+      }
+    ],
+    "P16C61": [
+      {
+        "compare_va": "0x409148",
+        "constructor_va": "0x43B7A0",
+        "selector_va": "0x43BB04"
+      }
+    ],
+    "P16C84": [
+      {
+        "compare_va": "0x408FD1",
+        "constructor_va": "0x435AE4",
+        "selector_va": "0x435D48"
+      }
+    ],
+    "P16CXXX": [
+      {
+        "compare_va": "0x40C046",
+        "constructor_va": "0x51AD94",
+        "selector_va": "0x51B0E8"
+      }
+    ],
+    "P16F628": [
+      {
+        "compare_va": "0x40A726",
+        "constructor_va": "0x4A7F94",
+        "selector_va": "0x4A81F4"
+      }
+    ],
+    "P16F628A": [
+      {
+        "compare_va": "0x40BD22",
+        "constructor_va": "0x506628",
+        "selector_va": "0x506840"
+      }
+    ],
+    "P16F7X": [
+      {
+        "compare_va": "0x40A270",
+        "constructor_va": "0x48F9A0",
+        "selector_va": "0x48FC04"
+      }
+    ],
+    "P16F87X": [
+      {
+        "compare_va": "0x409DBA",
+        "constructor_va": "0x47CDCC",
+        "selector_va": "0x47D02C"
+      }
+    ],
+    "P17C4X": [
+      {
+        "compare_va": "0x40BEB4",
+        "constructor_va": "0x50CF68",
+        "selector_va": "0x50D2C4"
+      }
+    ],
+    "P18CXXX": [
+      {
+        "compare_va": "0x40BE2E",
+        "constructor_va": "0x50F0F8",
+        "selector_va": "0x50F4C8"
+      }
+    ],
+    "P18FXX2": [
+      {
+        "compare_va": "0x40BDA8",
+        "constructor_va": "0x509CA8",
+        "selector_va": "0x50A02C"
+      }
+    ],
+    "P2051": [
+      {
+        "compare_va": "0x408707",
+        "constructor_va": "0x416508",
+        "selector_va": "0x41663C"
+      }
+    ],
+    "P22V10": [
+      {
+        "compare_va": "0x408E5A",
+        "constructor_va": "0x433A1C",
+        "selector_va": "0x433B58"
+      }
+    ],
+    "P24": [
+      {
+        "compare_va": "0x408BE9",
+        "constructor_va": "0x526028",
+        "selector_va": "0x526160"
+      }
+    ],
+    "P24C853": [
+      {
+        "compare_va": "0x408B6C",
+        "constructor_va": "0x53BC5C",
+        "selector_va": "0x53BD94"
+      }
+    ],
+    "P27": [
+      {
+        "compare_va": "0x408978",
+        "constructor_va": "0x41F550",
+        "selector_va": "0x41F684"
+      }
+    ],
+    "P2816": [
+      {
+        "compare_va": "0x408DDD",
+        "constructor_va": "0x42B0D8",
+        "selector_va": "0x42B20C"
+      }
+    ],
+    "P29EEX": [
+      {
+        "compare_va": "0x409E40",
+        "constructor_va": "0x48022C",
+        "selector_va": "0x480360"
+      }
+    ],
+    "P29F": [
+      {
+        "compare_va": "0x408A72",
+        "constructor_va": "0x423568",
+        "selector_va": "0x4236AC"
+      }
+    ],
+    "P29F640": [
+      {
+        "compare_va": "0x40B9FE",
+        "constructor_va": "0x4FCB50",
+        "selector_va": "0x4FCD48"
+      }
+    ],
+    "P89C51": [
+      {
+        "compare_va": "0x40860D",
+        "constructor_va": "0x410FE8",
+        "selector_va": "0x411208"
+      }
+    ],
+    "P89C51RX2XX": [
+      {
+        "compare_va": "0x40B7E6",
+        "constructor_va": "0x4F4BD0",
+        "selector_va": "0x4F4E00"
+      }
+    ],
+    "P89C5WD": [
+      {
+        "compare_va": "0x40868A",
+        "constructor_va": "0x475434",
+        "selector_va": "0x47563C"
+      }
+    ],
+    "P89LPC932": [
+      {
+        "compare_va": "0x40BC9C",
+        "constructor_va": "0x532040",
+        "selector_va": "0x532520"
+      }
+    ],
+    "P93": [
+      {
+        "compare_va": "0x4091C5",
+        "constructor_va": "0x43E68C",
+        "selector_va": "0x43E7C0"
+      }
+    ],
+    "P93C853": [
+      {
+        "compare_va": "0x409242",
+        "constructor_va": "0x52E030",
+        "selector_va": "0x52E168"
+      }
+    ],
+    "P93C853X16": [
+      {
+        "compare_va": "0x409342",
+        "constructor_va": "0x560B18",
+        "selector_va": "0x560C54"
+      }
+    ],
+    "P93X16": [
+      {
+        "compare_va": "0x4092BF",
+        "constructor_va": "0x528150",
+        "selector_va": "0x528288"
+      }
+    ],
+    "P97C2051": [
+      {
+        "compare_va": "0x408801",
+        "constructor_va": "0x41AE10",
+        "selector_va": "0x41AF44"
+      }
+    ],
+    "PALCEGAL": [
+      {
+        "compare_va": "0x409C28",
+        "constructor_va": "0x4729B0",
+        "selector_va": "0x472AF4"
+      }
+    ],
+    "PHI8758": [
+      {
+        "compare_va": "0x4097F8",
+        "constructor_va": "0x45C5E4",
+        "selector_va": "0x45C7C0"
+      }
+    ],
+    "PHI87591": [
+      {
+        "compare_va": "0x40A164",
+        "constructor_va": "0x48AD38",
+        "selector_va": "0x48AF34"
+      }
+    ],
+    "PHI87LP": [
+      {
+        "compare_va": "0x4094D4",
+        "constructor_va": "0x445480",
+        "selector_va": "0x44572C"
+      }
+    ],
+    "PHI89C51": [
+      {
+        "compare_va": "0x408F54",
+        "constructor_va": "0x447C74",
+        "selector_va": "0x447E78"
+      }
+    ],
+    "PHI89NEW": [
+      {
+        "compare_va": "0x40A0DE",
+        "constructor_va": "0x485818",
+        "selector_va": "0x485A4C"
+      }
+    ],
+    "PHI89RX2": [
+      {
+        "compare_va": "0x40A058",
+        "constructor_va": "0x4881A4",
+        "selector_va": "0x4883CC"
+      }
+    ],
+    "PI28F": [
+      {
+        "compare_va": "0x4089F5",
+        "constructor_va": "0x44D0A8",
+        "selector_va": "0x44D1EC"
+      }
+    ],
+    "PI28F001": [
+      {
+        "compare_va": "0x4088FB",
+        "constructor_va": "0x4260E4",
+        "selector_va": "0x42622C"
+      }
+    ],
+    "PIC12F": [
+      {
+        "compare_va": "0x40B5CE",
+        "constructor_va": "0x4E9DC0",
+        "selector_va": "0x4E9FD4"
+      }
+    ],
+    "PIC12F6XX": [
+      {
+        "compare_va": "0x40C582",
+        "constructor_va": "0x547A90",
+        "selector_va": "0x547CA8"
+      }
+    ],
+    "PIC1687XA": [
+      {
+        "compare_va": "0x40B2AA",
+        "constructor_va": "0x4D7A00",
+        "selector_va": "0x4D7C18"
+      }
+    ],
+    "PIC16F": [
+      {
+        "compare_va": "0x40B224",
+        "constructor_va": "0x4D3170",
+        "selector_va": "0x4D3388"
+      }
+    ],
+    "PIC16F5X": [
+      {
+        "compare_va": "0x40C3F0",
+        "constructor_va": "0x54035C",
+        "selector_va": "0x540574"
+      }
+    ],
+    "PIC16F5XX": [
+      {
+        "compare_va": "0x40C608",
+        "constructor_va": "0x54DBB4",
+        "selector_va": "0x54DCE8"
+      }
+    ],
+    "PIC16F630": [
+      {
+        "compare_va": "0x40B654",
+        "constructor_va": "0x4ED674",
+        "selector_va": "0x4ED888"
+      }
+    ],
+    "PIC16FEE": [
+      {
+        "compare_va": "0x40B19E",
+        "constructor_va": "0x4CEB38",
+        "selector_va": "0x4CED4C"
+      }
+    ],
+    "PSM2952": [
+      {
+        "compare_va": "0x409A10",
+        "constructor_va": "0x4643EC",
+        "selector_va": "0x46463C"
+      }
+    ],
+    "PW27": [
+      {
+        "compare_va": "0x40887E",
+        "constructor_va": "0x41CE84",
+        "selector_va": "0x41CFB8"
+      }
+    ],
+    "SM59064": [
+      {
+        "compare_va": "0x40A50E",
+        "constructor_va": "0x49B97C",
+        "selector_va": "0x49BB9C"
+      }
+    ],
+    "SM59264": [
+      {
+        "compare_va": "0x40A594",
+        "constructor_va": "0x49E16C",
+        "selector_va": "0x49E3A4"
+      }
+    ],
+    "SM8951": [
+      {
+        "compare_va": "0x40A402",
+        "constructor_va": "0x497338",
+        "selector_va": "0x49757C"
+      }
+    ],
+    "SM89516": [
+      {
+        "compare_va": "0x40A488",
+        "constructor_va": "0x499678",
+        "selector_va": "0x4998C8"
+      }
+    ],
+    "SST25": [
+      {
+        "compare_va": "0x40BC16",
+        "constructor_va": "0x556434",
+        "selector_va": "0x556604"
+      }
+    ],
+    "SST27SF": [
+      {
+        "compare_va": "0x409F4C",
+        "constructor_va": "0x482F28",
+        "selector_va": "0x4830FC"
+      },
+      {
+        "compare_va": "0x409FD2",
+        "constructor_va": "0x482F28",
+        "selector_va": "0x4830FC"
+      }
+    ],
+    "SST28VF040": [
+      {
+        "compare_va": "0x40C36A",
+        "constructor_va": "0x53DD10",
+        "selector_va": "0x53DE58"
+      }
+    ],
+    "SST29EE": [
+      {
+        "compare_va": "0x409EC6",
+        "constructor_va": "0x48022C",
+        "selector_va": "0x480360"
+      }
+    ],
+    "SST29XF": [
+      {
+        "compare_va": "0x40A2F6",
+        "constructor_va": "0x492530",
+        "selector_va": "0x492674"
+      }
+    ],
+    "SST49LF008": [
+      {
+        "compare_va": "0x40B118",
+        "constructor_va": "0x4CBA5C",
+        "selector_va": "0x4CBBA4"
+      }
+    ],
+    "SST89C5X": [
+      {
+        "compare_va": "0x40955A",
+        "constructor_va": "0x523FA0",
+        "selector_va": "0x524154"
+      }
+    ],
+    "SST89E554": [
+      {
+        "compare_va": "0x40B6DA",
+        "constructor_va": "0x4E7904",
+        "selector_va": "0x4E7AB8"
+      }
+    ],
+    "SST89E564": [
+      {
+        "compare_va": "0x40B760",
+        "constructor_va": "0x4E555C",
+        "selector_va": "0x4E5710"
+      }
+    ],
+    "ST93S": [
+      {
+        "compare_va": "0x40C714",
+        "constructor_va": "0x56273C",
+        "selector_va": "0x562874"
+      }
+    ],
+    "STC516X2": [
+      {
+        "compare_va": "0x40CA38",
+        "constructor_va": "0x56E6E0",
+        "selector_va": "0x56E920"
+      }
+    ],
+    "STC89": [
+      {
+        "compare_va": "0x40C9B2",
+        "constructor_va": "0x56BE0C",
+        "selector_va": "0x56BF44"
+      }
+    ],
+    "T89C51RC2": [
+      {
+        "compare_va": "0x40B4C2",
+        "constructor_va": "0x4E0420",
+        "selector_va": "0x4E0624"
+      }
+    ],
+    "T89C51RD2": [
+      {
+        "compare_va": "0x40B3B6",
+        "constructor_va": "0x4DD5E0",
+        "selector_va": "0x4DD7E4"
+      }
+    ],
+    "TESTRAM": [
+      {
+        "compare_va": "0x409904",
+        "constructor_va": "0x45F65C",
+        "selector_va": "0x45F794"
+      }
+    ],
+    "V29C51004": [
+      {
+        "compare_va": "0x40A37C",
+        "constructor_va": "0x494BCC",
+        "selector_va": "0x494D18"
+      }
+    ],
+    "V87C58": [
+      {
+        "compare_va": "0x40A1EA",
+        "constructor_va": "0x48D380",
+        "selector_va": "0x48D58C"
+      }
+    ],
+    "W29C": [
+      {
+        "compare_va": "0x40A61A",
+        "constructor_va": "0x4A04B8",
+        "selector_va": "0x4A05EC"
+      }
+    ],
+    "W7851": [
+      {
+        "compare_va": "0x408784",
+        "constructor_va": "0x4139F4",
+        "selector_va": "0x413C3C"
+      }
+    ],
+    "W78E516": [
+      {
+        "compare_va": "0x409B1C",
+        "constructor_va": "0x46DCF4",
+        "selector_va": "0x46DE2C"
+      }
+    ],
+    "W79E82X": [
+      {
+        "compare_va": "0x40C92C",
+        "constructor_va": "0x567100",
+        "selector_va": "0x5672DC"
+      }
+    ],
+    "X28C": [
+      {
+        "compare_va": "0x409CAE",
+        "constructor_va": "0x4777E8",
+        "selector_va": "0x47791C"
+      }
+    ],
+    "X5045": [
+      {
+        "compare_va": "0x40C152",
+        "constructor_va": "0x522368",
+        "selector_va": "0x52249C"
+      }
+    ]
+  },
+  "tables": {
+    "P24": {
+      "initializer_va": "0x526A58",
+      "profiles": {
+        "1": {
+          "record_va": "0x526AC7",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "1: 24c01A  128x8",
+          "raw_fields": {
+            "0x32C": 127,
+            "0x324": 7,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x338": 4
+          },
+          "capacity_bytes": 128
+        },
+        "2": {
+          "record_va": "0x526B46",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "2: 24c02   256x8",
+          "raw_fields": {
+            "0x32C": 255,
+            "0x324": 8,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 8
+          },
+          "capacity_bytes": 256
+        },
+        "3": {
+          "record_va": "0x526BE0",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "3: 24c04   512x8",
+          "raw_fields": {
+            "0x32C": 511,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 16
+          },
+          "capacity_bytes": 512
+        },
+        "4": {
+          "record_va": "0x526C7B",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "4: 24c08   1024x8",
+          "raw_fields": {
+            "0x32C": 1023,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 16
+          },
+          "capacity_bytes": 1024
+        },
+        "5": {
+          "record_va": "0x526D16",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "5: 24c16   2048x8",
+          "raw_fields": {
+            "0x32C": 2047,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 16
+          },
+          "capacity_bytes": 2048
+        },
+        "6": {
+          "record_va": "0x526DAF",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "6: 24c32   4kx8",
+          "raw_fields": {
+            "0x32C": 4095,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 32
+          },
+          "capacity_bytes": 4096
+        },
+        "7": {
+          "record_va": "0x526E48",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "7: 24c64   8kx8",
+          "raw_fields": {
+            "0x32C": 8191,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 32
+          },
+          "capacity_bytes": 8192
+        },
+        "8": {
+          "record_va": "0x526EDE",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "8: 24c128   16kx8",
+          "raw_fields": {
+            "0x32C": 16383,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 64
+          },
+          "capacity_bytes": 16384
+        },
+        "9": {
+          "record_va": "0x526F7E",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "9: 24c256   32kx8",
+          "raw_fields": {
+            "0x32C": 32767,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 64
+          },
+          "capacity_bytes": 32768
+        },
+        "10": {
+          "record_va": "0x52701A",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "10: 24c512   64kx8",
+          "raw_fields": {
+            "0x32C": 65535,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 128
+          },
+          "capacity_bytes": 65536
+        },
+        "11": {
+          "record_va": "0x5270B6",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "11: 24c1024 128kx8",
+          "raw_fields": {
+            "0x32C": 65535,
+            "0x324": 9,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 23,
+            "0x335": 17,
+            "0x336": 18,
+            "0x337": 19,
+            "0x338": 256
+          },
+          "capacity_bytes": 65536
+        },
+        "12": {
+          "record_va": "0x52714C",
+          "bitstream": "i2c24c.bit",
+          "topwin_label": "12: X24c01  128x8",
+          "raw_fields": {
+            "0x32C": 127,
+            "0x324": 7,
+            "0x328": 8,
+            "0x331": 22,
+            "0x330": 21,
+            "0x332": 24,
+            "0x333": 20,
+            "0x334": 0,
+            "0x335": 0,
+            "0x336": 0,
+            "0x337": 0
+          },
+          "capacity_bytes": 128
+        }
+      }
+    },
+    "P29F640": {
+      "initializer_va": "0x4FD14C",
+      "profiles": {
+        "1": {
+          "record_va": "0x4FD16B",
+          "raw_fields": {
+            "0x378": 16,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 4294967294,
+            "0x3B4": 15615,
+            "0x390": 262143,
+            "0x3B8": 4294967295,
+            "0x3BC": 15615,
+            "0x394": 524287,
+            "0x3C0": 4294967295,
+            "0x3C4": 15615,
+            "0x398": 1048575,
+            "0x3C8": 4294967295,
+            "0x3CC": 48383,
+            "0x39C": 2097151,
+            "0x3D0": 4294967295,
+            "0x3D4": 64767,
+            "0x3A0": 4194303,
+            "0x3D8": 4294967295,
+            "0x3DC": 64767,
+            "0x3A4": 8388607,
+            "0x3E0": 4294967295,
+            "0x3E4": 65279,
+            "0x374": 65535,
+            "0x37A": 100,
+            "0x379": 21,
+            "0x37B": 44,
+            "0x37C": 12,
+            "0x37D": 39
+          },
+          "bitstream": "tsop48at49f321.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        },
+        "2": {
+          "record_va": "0x4FD2F7",
+          "raw_fields": {
+            "0x378": 16,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 3221225456,
+            "0x3B4": 255,
+            "0x390": 262143,
+            "0x3B8": 3221225470,
+            "0x3BC": 255,
+            "0x394": 524287,
+            "0x3C0": 3221225471,
+            "0x3C4": 255,
+            "0x398": 1048575,
+            "0x3C8": 3221225471,
+            "0x3CC": 255,
+            "0x39C": 2097151,
+            "0x3D0": 3221225471,
+            "0x3D4": 255,
+            "0x3A0": 4194303,
+            "0x3D8": 4294959103,
+            "0x3DC": 53247,
+            "0x3A4": 8388607,
+            "0x3E0": 4294967295,
+            "0x3E4": 255,
+            "0x374": 65535,
+            "0x37A": 100,
+            "0x379": 21,
+            "0x37B": 44,
+            "0x37C": 12,
+            "0x37D": 39
+          },
+          "bitstream": "tsop48p29.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        },
+        "3": {
+          "record_va": "0x4FD475",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 4,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 4093378558,
+            "0x3C4": 255,
+            "0x398": 1048575,
+            "0x3C8": 4093378558,
+            "0x3CC": 255,
+            "0x39C": 2097151,
+            "0x3D0": 4093378558,
+            "0x3D4": 255,
+            "0x374": 65535,
+            "0x37A": 101,
+            "0x379": 101,
+            "0x37B": 40,
+            "0x37C": 14,
+            "0x37D": 37
+          },
+          "bitstream": "mbm29f008tsop40.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "4": {
+          "record_va": "0x4FD5B9",
+          "raw_fields": {
+            "0x378": 16,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 2147483646,
+            "0x3B4": 1023,
+            "0x390": 262143,
+            "0x3B8": 4294967294,
+            "0x3BC": 1023,
+            "0x394": 524287,
+            "0x3C0": 4294967295,
+            "0x3C4": 1023,
+            "0x398": 1048575,
+            "0x3C8": 4294967295,
+            "0x3CC": 33791,
+            "0x39C": 2097151,
+            "0x3D0": 4294967295,
+            "0x3D4": 50175,
+            "0x374": 65535,
+            "0x37A": 100,
+            "0x379": 21,
+            "0x37B": 44,
+            "0x37C": 12,
+            "0x37D": 39
+          },
+          "bitstream": "sop44p29.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "5": {
+          "record_va": "0x4FD6F5",
+          "raw_fields": {
+            "0x378": 8,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x398": 1048575,
+            "0x3C8": 0,
+            "0x3CC": 0,
+            "0x39C": 2097151,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x374": 65535,
+            "0x37A": 20,
+            "0x379": 21,
+            "0x37B": 48,
+            "0x37C": 27,
+            "0x37D": 3
+          },
+          "bitstream": "mbm29f080sop44.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "6": {
+          "record_va": "0x4FD831",
+          "raw_fields": {
+            "0x378": 16,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x39C": 2097151,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x374": 65535,
+            "0x37A": 100,
+            "0x379": 21,
+            "0x37B": 47,
+            "0x37C": 12,
+            "0x37D": 39
+          },
+          "bitstream": "Am29lv160sop44.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "5": 2097151
+          }
+        },
+        "7": {
+          "record_va": "0x4FD8E9",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 4,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 4294967264,
+            "0x3B4": 13,
+            "0x390": 262143,
+            "0x3B8": 4294967264,
+            "0x3BC": 15,
+            "0x374": 65535,
+            "0x37A": 20,
+            "0x379": 36,
+            "0x37B": 5,
+            "0x37C": 28,
+            "0x37D": 30
+          },
+          "bitstream": "at29c040dip32.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143
+          }
+        },
+        "8": {
+          "record_va": "0x4FD9CA",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 4,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x398": 1048575,
+            "0x3C8": 3489660926,
+            "0x3CC": 255,
+            "0x39C": 2097151,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x374": 65535,
+            "0x37A": 20,
+            "0x379": 21,
+            "0x37B": 2,
+            "0x37C": 27,
+            "0x37D": 5
+          },
+          "bitstream": "MBM29f080tsop40.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "9": {
+          "record_va": "0x4FDB0E",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 3,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x398": 1048575,
+            "0x3C8": 0,
+            "0x3CC": 0,
+            "0x39C": 2097151,
+            "0x3D0": 805305407,
+            "0x3D4": 61436,
+            "0x374": 65535,
+            "0x37A": 20,
+            "0x379": 21,
+            "0x37B": 46,
+            "0x37C": 27,
+            "0x37D": 1
+          },
+          "bitstream": "MBM29f016tsop48.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "10": {
+          "record_va": "0x4FDC52",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 4,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x398": 1048575,
+            "0x3C8": 4093378556,
+            "0x3CC": 127,
+            "0x39C": 2097151,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x374": 65535,
+            "0x37A": 101,
+            "0x379": 101,
+            "0x37B": 40,
+            "0x37C": 14,
+            "0x37D": 37
+          },
+          "bitstream": "mbm29f008tsop40.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "11": {
+          "record_va": "0x4FDD96",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 4,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x398": 1048575,
+            "0x3C8": 3132448767,
+            "0x3CC": 34031,
+            "0x39C": 2097151,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x374": 65535,
+            "0x37A": 100,
+            "0x379": 21,
+            "0x37B": 0,
+            "0x37C": 12,
+            "0x37D": 40
+          },
+          "bitstream": "mbm29f008tsop48.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        },
+        "12": {
+          "record_va": "0x4FDEDA",
+          "raw_fields": {
+            "0x378": 8,
+            "0x370": 4,
+            "0x388": 0,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x38C": 131071,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x390": 262143,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x394": 524287,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x398": 1048575,
+            "0x3C8": 4294967288,
+            "0x3CC": 31,
+            "0x39C": 2097151,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x374": 65535,
+            "0x37A": 20,
+            "0x379": 36,
+            "0x37B": 0,
+            "0x37C": 28,
+            "0x37D": 30
+          },
+          "bitstream": "mbm29f008dip34.bit",
+          "last_address_by_mem": {
+            "0": 0,
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151
+          }
+        }
+      },
+      "selector_parameters": [
+        "mem",
+        "dly",
+        "era",
+        "cm3",
+        "prt",
+        "ptw",
+        "msk",
+        "vcc"
+      ]
+    },
+    "P93": {
+      "initializer_va": "0x43ED0C",
+      "profiles": {
+        "1": {
+          "record_va": "0x43ED7A",
+          "topwin_label": "1: 93c46    128x8",
+          "raw_fields": {
+            "0x32C": 127,
+            "0x324": 7,
+            "0x328": 8,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 22,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "2": {
+          "record_va": "0x43EE04",
+          "topwin_label": "2: 93c56  256x8",
+          "raw_fields": {
+            "0x32C": 255,
+            "0x324": 9,
+            "0x328": 8,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "3": {
+          "record_va": "0x43EE90",
+          "topwin_label": "3: 93c66    512x8",
+          "raw_fields": {
+            "0x32C": 511,
+            "0x324": 9,
+            "0x328": 8,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "4": {
+          "record_va": "0x43EF1C",
+          "topwin_label": "4: 93c46    64x16",
+          "raw_fields": {
+            "0x32C": 63,
+            "0x324": 6,
+            "0x328": 16,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "5": {
+          "record_va": "0x43EFA7",
+          "topwin_label": "5: 93c56  128x16",
+          "raw_fields": {
+            "0x32C": 127,
+            "0x324": 8,
+            "0x328": 16,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "6": {
+          "record_va": "0x43F034",
+          "topwin_label": "6: 93c66    256x16",
+          "raw_fields": {
+            "0x32C": 255,
+            "0x324": 8,
+            "0x328": 16,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "7": {
+          "record_va": "0x43F0BE",
+          "topwin_label": "7: 93c57  256x8",
+          "raw_fields": {
+            "0x32C": 255,
+            "0x324": 8,
+            "0x328": 8,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "8": {
+          "record_va": "0x43F148",
+          "topwin_label": "8: 93c86   2Kx8",
+          "raw_fields": {
+            "0x32C": 2047,
+            "0x324": 11,
+            "0x328": 8,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "9": {
+          "record_va": "0x43F1D3",
+          "topwin_label": "9: 93c86   1Kx16",
+          "raw_fields": {
+            "0x32C": 1023,
+            "0x324": 10,
+            "0x328": 16,
+            "0x337": 17,
+            "0x332": 18,
+            "0x330": 19,
+            "0x331": 20,
+            "0x334": 21,
+            "0x336": 22,
+            "0x335": 23,
+            "0x333": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        }
+      },
+      "selector_parameters": []
+    },
+    "P93X16": {
+      "initializer_va": "0x5287F8",
+      "profiles": {
+        "1": {
+          "record_va": "0x528860",
+          "topwin_label": "1: 93c46    64x16",
+          "raw_fields": {
+            "0x330": 127,
+            "0x328": 6,
+            "0x32C": 16,
+            "0x33B": 17,
+            "0x336": 18,
+            "0x334": 19,
+            "0x335": 20,
+            "0x338": 21,
+            "0x33A": 22,
+            "0x339": 23,
+            "0x337": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "2": {
+          "record_va": "0x5288EB",
+          "topwin_label": "2: 93c56  128x16",
+          "raw_fields": {
+            "0x330": 255,
+            "0x328": 8,
+            "0x32C": 16,
+            "0x33B": 17,
+            "0x336": 18,
+            "0x334": 19,
+            "0x335": 20,
+            "0x338": 21,
+            "0x33A": 22,
+            "0x339": 23,
+            "0x337": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "3": {
+          "record_va": "0x528978",
+          "topwin_label": "3: 93c66    256x16",
+          "raw_fields": {
+            "0x330": 511,
+            "0x328": 8,
+            "0x32C": 16,
+            "0x33B": 17,
+            "0x336": 18,
+            "0x334": 19,
+            "0x335": 20,
+            "0x338": 21,
+            "0x33A": 22,
+            "0x339": 23,
+            "0x337": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "4": {
+          "record_va": "0x528A04",
+          "topwin_label": "4: 93c76   512x16",
+          "raw_fields": {
+            "0x330": 1023,
+            "0x328": 9,
+            "0x32C": 16,
+            "0x33B": 17,
+            "0x336": 18,
+            "0x334": 19,
+            "0x335": 20,
+            "0x338": 21,
+            "0x33A": 22,
+            "0x339": 23,
+            "0x337": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        },
+        "5": {
+          "record_va": "0x528A8F",
+          "topwin_label": "5: 93c86   1Kx16",
+          "raw_fields": {
+            "0x330": 2047,
+            "0x328": 10,
+            "0x32C": 16,
+            "0x33B": 17,
+            "0x336": 18,
+            "0x334": 19,
+            "0x335": 20,
+            "0x338": 21,
+            "0x33A": 22,
+            "0x339": 23,
+            "0x337": 24
+          },
+          "bitstream": "p93cxxx.bit"
+        }
+      },
+      "selector_parameters": []
+    },
+    "P2816": {
+      "initializer_va": "0x42B4C8",
+      "profiles": {
+        "1": {
+          "record_va": "0x42B545",
+          "topwin_label": "2816    21v",
+          "raw_fields": {
+            "0x33C": 2047,
+            "0x344": 4294965248,
+            "0x340": 63,
+            "0x34C": 3,
+            "0x348": 32,
+            "0x349": 29,
+            "0x34A": 255,
+            "0x350": 21000,
+            "0x34E": 144
+          },
+          "bitstream": "top2003.bit"
+        },
+        "2": {
+          "record_va": "0x42B5CF",
+          "topwin_label": "2816A   5v",
+          "raw_fields": {
+            "0x33C": 2047,
+            "0x344": 4294965248,
+            "0x340": 63,
+            "0x34C": 2,
+            "0x348": 32,
+            "0x349": 0,
+            "0x34A": 29,
+            "0x350": 0,
+            "0x34E": 0
+          },
+          "bitstream": "top2003.bit"
+        },
+        "3": {
+          "record_va": "0x42B654",
+          "topwin_label": "28c16   5v",
+          "raw_fields": {
+            "0x33C": 2047,
+            "0x344": 4294965248,
+            "0x340": 63,
+            "0x34C": 2,
+            "0x348": 32,
+            "0x349": 0,
+            "0x34A": 29,
+            "0x350": 0,
+            "0x34E": 0
+          },
+          "bitstream": "top2003.bit"
+        },
+        "4": {
+          "record_va": "0x42B6D9",
+          "topwin_label": "2817A   5v",
+          "raw_fields": {
+            "0x33C": 2047,
+            "0x344": 4294965248,
+            "0x340": 63,
+            "0x34C": 2,
+            "0x348": 34,
+            "0x349": 0,
+            "0x34A": 33,
+            "0x350": 0,
+            "0x34E": 0
+          },
+          "bitstream": "top2003.bit"
+        },
+        "5": {
+          "record_va": "0x42B75E",
+          "topwin_label": "28c17   5v",
+          "raw_fields": {
+            "0x33C": 2047,
+            "0x344": 4294965248,
+            "0x340": 63,
+            "0x34C": 2,
+            "0x348": 34,
+            "0x349": 0,
+            "0x34A": 33,
+            "0x350": 0,
+            "0x34E": 0
+          },
+          "bitstream": "top2003.bit"
+        },
+        "6": {
+          "record_va": "0x42B7E3",
+          "topwin_label": "2864A   5v",
+          "raw_fields": {
+            "0x33C": 8191,
+            "0x344": 4294959104,
+            "0x340": 63,
+            "0x34C": 2,
+            "0x348": 34,
+            "0x349": 0,
+            "0x34A": 33,
+            "0x350": 0,
+            "0x34E": 0
+          },
+          "bitstream": "top2003.bit"
+        },
+        "7": {
+          "record_va": "0x42B868",
+          "topwin_label": "28c64   5v",
+          "raw_fields": {
+            "0x33C": 8191,
+            "0x344": 4294959104,
+            "0x340": 63,
+            "0x34C": 1,
+            "0x348": 34,
+            "0x349": 0,
+            "0x34A": 33,
+            "0x350": 0,
+            "0x34E": 0
+          },
+          "bitstream": "top2003.bit"
+        }
+      },
+      "selector_parameters": []
+    },
+    "W78E516": {
+      "initializer_va": "0x46ED1C",
+      "profiles": {
+        "0": {
+          "record_va": "0x46ED65",
+          "topwin_label": "0: W78E51C (4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 4095,
+            "0x35C": 4095,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "1": {
+          "record_va": "0x46EDCA",
+          "topwin_label": "1: W78E52C (8K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 8191,
+            "0x35C": 8191,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "2": {
+          "record_va": "0x46EE2F",
+          "topwin_label": "2: W78E54C (16K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 16383,
+            "0x35C": 16383,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "3": {
+          "record_va": "0x46EE95",
+          "topwin_label": "3: W78E58B  (32K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 32767,
+            "0x35C": 36863,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "4": {
+          "record_va": "0x46EEFB",
+          "topwin_label": "4: W78LE58  (32K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 32767,
+            "0x35C": 36863,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "5": {
+          "record_va": "0x46EF61",
+          "topwin_label": "5: W78E516B (64K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 65535,
+            "0x35C": 69631,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "6": {
+          "record_va": "0x46EFC7",
+          "topwin_label": "6: W78LE516 (64K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 65535,
+            "0x35C": 69631,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "7": {
+          "record_va": "0x46F02D",
+          "topwin_label": "7: W77LE516 (64K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 65535,
+            "0x35C": 69631,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        },
+        "8": {
+          "record_va": "0x46F093",
+          "topwin_label": "8: W77E532 (128K+4K)",
+          "raw_fields": {
+            "0x354": 12,
+            "0x355": 0,
+            "0x356": 1,
+            "0x358": 131071,
+            "0x35C": 135167,
+            "0x357": 1
+          },
+          "bitstream_candidates": [
+            "top2003at51plcc44.bit",
+            "top2003.bit"
+          ]
+        }
+      },
+      "selector_parameters": [
+        "cfg"
+      ]
+    },
+    "P16C61": {
+      "initializer_va": "0x43C4CC",
+      "profiles": {
+        "1": {
+          "record_va": "0x43C55B",
+          "topwin_label": "1: PIC16C64  (2k)",
+          "raw_fields": {
+            "0x370": 4095,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        },
+        "2": {
+          "record_va": "0x43C5D3",
+          "topwin_label": "2: PIC16C64A (2K)",
+          "raw_fields": {
+            "0x370": 4095,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        },
+        "3": {
+          "record_va": "0x43C64B",
+          "topwin_label": "3: PIC16C65  (4K)",
+          "raw_fields": {
+            "0x370": 8191,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        },
+        "4": {
+          "record_va": "0x43C6C3",
+          "topwin_label": "4: PIC16C65A (4K)",
+          "raw_fields": {
+            "0x370": 8191,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        },
+        "5": {
+          "record_va": "0x43C73B",
+          "topwin_label": "5: PIC16C74  (4K)",
+          "raw_fields": {
+            "0x370": 8191,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        },
+        "6": {
+          "record_va": "0x43C7B3",
+          "topwin_label": "6: PIC16C74A (4K)",
+          "raw_fields": {
+            "0x370": 8191,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        },
+        "7": {
+          "record_va": "0x43C82A",
+          "topwin_label": "7: PIC16C71 (1K)",
+          "raw_fields": {
+            "0x370": 2047,
+            "0x362": 15,
+            "0x363": 25,
+            "0x364": 16,
+            "0x365": 23,
+            "0x366": 24,
+            "0x368": 27,
+            "0x36C": 26
+          },
+          "bitstream": "pic16dip18c.bit"
+        },
+        "8": {
+          "record_va": "0x43C8A1",
+          "topwin_label": "8: PIC16C61 (1K)",
+          "raw_fields": {
+            "0x370": 2047,
+            "0x362": 15,
+            "0x363": 25,
+            "0x364": 16,
+            "0x365": 23,
+            "0x366": 24,
+            "0x368": 27,
+            "0x36C": 26
+          },
+          "bitstream": "pic16dip18c.bit"
+        },
+        "9": {
+          "record_va": "0x43C91A",
+          "topwin_label": "9: PIC16C620 (512)",
+          "raw_fields": {
+            "0x370": 1023,
+            "0x362": 15,
+            "0x363": 25,
+            "0x364": 16,
+            "0x365": 23,
+            "0x366": 24,
+            "0x368": 27,
+            "0x36C": 26
+          },
+          "bitstream": "pic16dip18c.bit"
+        },
+        "10": {
+          "record_va": "0x43C993",
+          "topwin_label": "10: PIC16C621 (1K)",
+          "raw_fields": {
+            "0x370": 2047,
+            "0x362": 15,
+            "0x363": 25,
+            "0x364": 16,
+            "0x365": 23,
+            "0x366": 24,
+            "0x368": 27,
+            "0x36C": 26
+          },
+          "bitstream": "pic16dip18c.bit"
+        },
+        "11": {
+          "record_va": "0x43CA0B",
+          "topwin_label": "11:PIC16C622 (2K)",
+          "raw_fields": {
+            "0x370": 4095,
+            "0x362": 15,
+            "0x363": 25,
+            "0x364": 16,
+            "0x365": 23,
+            "0x366": 24,
+            "0x368": 27,
+            "0x36C": 26
+          },
+          "bitstream": "pic16dip18c.bit"
+        },
+        "12": {
+          "record_va": "0x43CA82",
+          "topwin_label": "12:PIC16C62 (2K)",
+          "raw_fields": {
+            "0x370": 4095,
+            "0x362": 7,
+            "0x363": 26,
+            "0x364": 25,
+            "0x365": 33,
+            "0x366": 34,
+            "0x368": 29,
+            "0x36C": 30
+          },
+          "bitstream": "pic16dip28c.bit"
+        },
+        "13": {
+          "record_va": "0x43CAF9",
+          "topwin_label": "13:PIC16C73 (4K)",
+          "raw_fields": {
+            "0x370": 8191,
+            "0x362": 7,
+            "0x363": 26,
+            "0x364": 25,
+            "0x365": 33,
+            "0x366": 34,
+            "0x368": 15,
+            "0x36C": 16
+          },
+          "bitstream": "pic16dip28c.bit"
+        },
+        "14": {
+          "record_va": "0x43CB70",
+          "topwin_label": "14:PIC16C72 (2K)",
+          "raw_fields": {
+            "0x370": 4095,
+            "0x362": 7,
+            "0x363": 26,
+            "0x364": 25,
+            "0x365": 33,
+            "0x366": 34,
+            "0x368": 15,
+            "0x36C": 16
+          },
+          "bitstream": "pic16dip28c.bit"
+        },
+        "15": {
+          "record_va": "0x43CBE7",
+          "topwin_label": "15:PIC16C76 (8K)",
+          "raw_fields": {
+            "0x370": 16383,
+            "0x362": 7,
+            "0x363": 26,
+            "0x364": 25,
+            "0x365": 33,
+            "0x366": 34,
+            "0x368": 15,
+            "0x36C": 16
+          },
+          "bitstream": "pic16dip28c.bit"
+        },
+        "16": {
+          "record_va": "0x43CC5F",
+          "topwin_label": "16: PIC16C77 (8K)",
+          "raw_fields": {
+            "0x370": 16383,
+            "0x362": 1,
+            "0x363": 32,
+            "0x364": 31,
+            "0x365": 39,
+            "0x366": 38,
+            "0x368": 13,
+            "0x36C": 14
+          },
+          "bitstream": "pic16dip40c.bit"
+        }
+      },
+      "selector_parameters": [
+        "add"
+      ]
+    },
+    "PI28F": {
+      "initializer_va": "0x44D488",
+      "profiles": {
+        "1": {
+          "record_va": "0x44D51A",
+          "topwin_label": "i28f256",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 268402688,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x35C": 268402688,
+            "0x361": 36
+          }
+        },
+        "2": {
+          "record_va": "0x44D59D",
+          "topwin_label": "i28f257",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x35C": 4294934528,
+            "0x361": 36
+          }
+        },
+        "3": {
+          "record_va": "0x44D620",
+          "topwin_label": "i28f512",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 65535,
+            "0x35C": 4294901760,
+            "0x361": 36
+          }
+        },
+        "4": {
+          "record_va": "0x44D6B9",
+          "topwin_label": "i28f010",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36
+          }
+        },
+        "5": {
+          "record_va": "0x44D754",
+          "topwin_label": "i28f020",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36
+          }
+        },
+        "6": {
+          "record_va": "0x44D7EF",
+          "topwin_label": "i28f040",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36
+          }
+        }
+      }
+    },
+    "AT49F": {
+      "initializer_va": "0x44B070",
+      "profiles": {
+        "1": {
+          "record_va": "0x44B0C9",
+          "topwin_label": "AT49f010/001",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x360": 36
+          }
+        },
+        "2": {
+          "record_va": "0x44B12C",
+          "topwin_label": "AT49f020/002",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x360": 36
+          }
+        },
+        "3": {
+          "record_va": "0x44B18A",
+          "topwin_label": "AT49f040/004",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x360": 36
+          }
+        }
+      }
+    },
+    "AMD29f040": {
+      "initializer_va": "0x51DFC4",
+      "profiles": {
+        "1": {
+          "record_va": "0x51E06D",
+          "topwin_label": "AM29f256",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x35C": 4294934528,
+            "0x361": 36
+          }
+        },
+        "2": {
+          "record_va": "0x51E0E4",
+          "topwin_label": "AM29f512",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 65535,
+            "0x35C": 4294901760,
+            "0x361": 36
+          }
+        },
+        "3": {
+          "record_va": "0x51E153",
+          "topwin_label": "AM29f010",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36
+          }
+        },
+        "4": {
+          "record_va": "0x51E1D8",
+          "topwin_label": "AM29f020",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36
+          }
+        },
+        "5": {
+          "record_va": "0x51E25D",
+          "topwin_label": "AM29f040",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36
+          }
+        }
+      }
+    },
+    "SST29XF": {
+      "initializer_va": "0x4928D4",
+      "profiles": {
+        "1": {
+          "record_va": "0x492936",
+          "topwin_label": "1: 29f256",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x350": 32767,
+            "0x354": 4294934528,
+            "0x359": 36,
+            "0x360": 5000
+          }
+        },
+        "2": {
+          "record_va": "0x492993",
+          "topwin_label": "2: 29f512",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x350": 65535,
+            "0x354": 4294901760,
+            "0x359": 36,
+            "0x360": 5000
+          }
+        },
+        "3": {
+          "record_va": "0x4929EE",
+          "topwin_label": "3: 29F010",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x350": 131071,
+            "0x354": 4294836224,
+            "0x359": 36,
+            "0x360": 5000
+          }
+        },
+        "4": {
+          "record_va": "0x492A61",
+          "topwin_label": "4: 29F020",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x350": 262143,
+            "0x354": 4294705152,
+            "0x359": 36,
+            "0x360": 5000
+          }
+        },
+        "5": {
+          "record_va": "0x492AD4",
+          "topwin_label": "5: 29F040",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x350": 524287,
+            "0x354": 4294443008,
+            "0x359": 36,
+            "0x360": 5000
+          }
+        },
+        "6": {
+          "record_va": "0x492B51",
+          "topwin_label": "6: 39LF/VF512",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 3300,
+          "raw_fields": {
+            "0x350": 65535,
+            "0x354": 4294901760,
+            "0x359": 36,
+            "0x360": 3300
+          }
+        },
+        "7": {
+          "record_va": "0x492BB0",
+          "topwin_label": "7: 39LF/VF010",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 3300,
+          "raw_fields": {
+            "0x350": 131071,
+            "0x354": 4294836224,
+            "0x359": 36,
+            "0x360": 3300
+          }
+        },
+        "8": {
+          "record_va": "0x492C2B",
+          "topwin_label": "8: 39LF/VF020",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 3300,
+          "raw_fields": {
+            "0x350": 262143,
+            "0x354": 4294705152,
+            "0x359": 36,
+            "0x360": 3300
+          }
+        },
+        "9": {
+          "record_va": "0x492CA6",
+          "topwin_label": "9: 39LF/VF040",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 3300,
+          "raw_fields": {
+            "0x350": 524287,
+            "0x354": 4294443008,
+            "0x359": 36,
+            "0x360": 3300
+          }
+        }
+      }
+    },
+    "SST29EE": {
+      "initializer_va": "0x4805CC",
+      "profiles": {
+        "1": {
+          "record_va": "0x480655",
+          "topwin_label": "29ee256 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x360": 4294934528,
+            "0x364": 34
+          }
+        },
+        "2": {
+          "record_va": "0x4806DA",
+          "topwin_label": "29ee257 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x360": 4294934528,
+            "0x364": 36
+          }
+        },
+        "3": {
+          "record_va": "0x480749",
+          "topwin_label": "29ee512 (64K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 65535,
+            "0x360": 4294901760,
+            "0x364": 36
+          }
+        },
+        "4": {
+          "record_va": "0x4807CF",
+          "topwin_label": "29ee010 (128K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x360": 4294836224,
+            "0x364": 36
+          }
+        },
+        "5": {
+          "record_va": "0x48084B",
+          "topwin_label": "29ee020 (256K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x360": 4294705152,
+            "0x364": 36
+          }
+        },
+        "6": {
+          "record_va": "0x4808D1",
+          "topwin_label": "29ee040 (512K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x360": 4294443008,
+            "0x364": 36
+          }
+        }
+      }
+    },
+    "V29C51004": {
+      "initializer_va": "0x494FDC",
+      "profiles": {
+        "1": {
+          "record_va": "0x49509B",
+          "topwin_label": "No256",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x368": 32767,
+            "0x36C": 4294934528,
+            "0x371": 36
+          }
+        },
+        "2": {
+          "record_va": "0x49512D",
+          "topwin_label": "V29C51000T/B",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x368": 65535,
+            "0x36C": 4294901760,
+            "0x371": 36
+          }
+        },
+        "3": {
+          "record_va": "0x4951B7",
+          "topwin_label": "V29C51001T/B",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x368": 131071,
+            "0x36C": 4294836224,
+            "0x371": 36
+          }
+        },
+        "4": {
+          "record_va": "0x495241",
+          "topwin_label": "V29C51002T/B",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x368": 262143,
+            "0x36C": 4294705152,
+            "0x371": 36
+          }
+        },
+        "5": {
+          "record_va": "0x4952CB",
+          "topwin_label": "V29C51004T/B",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x368": 524287,
+            "0x36C": 4294443008,
+            "0x371": 36
+          }
+        }
+      }
+    },
+    "AT29CX": {
+      "initializer_va": "0x44FF3C",
+      "profiles": {
+        "1": {
+          "record_va": "0x44FFD4",
+          "topwin_label": "29C256 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x360": 4294934528,
+            "0x35C": 63,
+            "0x364": 34
+          }
+        },
+        "2": {
+          "record_va": "0x450042",
+          "topwin_label": "29C257 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x360": 4294934528,
+            "0x35C": 63,
+            "0x364": 36
+          }
+        },
+        "3": {
+          "record_va": "0x4500B0",
+          "topwin_label": "29C512 (64K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 65535,
+            "0x360": 4294901760,
+            "0x35C": 127,
+            "0x364": 36
+          }
+        },
+        "4": {
+          "record_va": "0x450136",
+          "topwin_label": "29C010A (128K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x360": 4294836224,
+            "0x35C": 127,
+            "0x364": 36
+          }
+        },
+        "5": {
+          "record_va": "0x4501B1",
+          "topwin_label": "29C020 (256K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x360": 4294705152,
+            "0x35C": 255,
+            "0x364": 36
+          }
+        },
+        "6": {
+          "record_va": "0x450237",
+          "topwin_label": "29C040  (512K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x360": 4294443008,
+            "0x35C": 255,
+            "0x364": 36
+          }
+        },
+        "7": {
+          "record_va": "0x4502B2",
+          "topwin_label": "29C040A (512K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x360": 4294443008,
+            "0x35C": 255,
+            "0x364": 36
+          }
+        }
+      }
+    },
+    "AT29C256": {
+      "initializer_va": "0x461AF4",
+      "profiles": {
+        "1": {
+          "record_va": "0x461B74",
+          "topwin_label": "29C256 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 32767,
+            "0x348": 4294934528,
+            "0x344": 63,
+            "0x34C": 34
+          }
+        }
+      }
+    },
+    "SST27SF": {
+      "initializer_va": "0x48339C",
+      "profiles": {
+        "1": {
+          "record_va": "0x48342D",
+          "topwin_label": "SST27SF256 (32Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 32767,
+            "0x348": 4294934528,
+            "0x34C": 34,
+            "0x354": 5000
+          }
+        },
+        "2": {
+          "record_va": "0x4834A9",
+          "topwin_label": "SST27SF512 (64Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 65535,
+            "0x348": 4294901760,
+            "0x34C": 34,
+            "0x354": 5000
+          }
+        },
+        "3": {
+          "record_va": "0x483522",
+          "topwin_label": "SST27SF010 (128Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 131071,
+            "0x348": 4294836224,
+            "0x34C": 36,
+            "0x354": 5000
+          }
+        },
+        "4": {
+          "record_va": "0x48359B",
+          "topwin_label": "SST27SF020 (256Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 262143,
+            "0x348": 4294705152,
+            "0x34C": 36,
+            "0x354": 5000
+          }
+        },
+        "5": {
+          "record_va": "0x48360B",
+          "topwin_label": "WSST27SF040 (512Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 524287,
+            "0x348": 4294443008,
+            "0x34C": 36,
+            "0x354": 5000
+          }
+        }
+      }
+    },
+    "AT28CX": {
+      "initializer_va": "0x428D44",
+      "profiles": {
+        "1": {
+          "record_va": "0x428DDC",
+          "topwin_label": "28C256 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 32767,
+            "0x350": 4294934528,
+            "0x34C": 63,
+            "0x354": 34,
+            "0x356": 33,
+            "0x35C": 5000
+          }
+        },
+        "2": {
+          "record_va": "0x428E6B",
+          "topwin_label": "28C257 (32K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 32767,
+            "0x350": 4294934528,
+            "0x34C": 63,
+            "0x354": 36,
+            "0x356": 35,
+            "0x35C": 5000
+          }
+        },
+        "3": {
+          "record_va": "0x428EFA",
+          "topwin_label": "28C512 (64K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 65535,
+            "0x350": 4294901760,
+            "0x34C": 127,
+            "0x354": 36,
+            "0x356": 35,
+            "0x35C": 5000
+          }
+        },
+        "4": {
+          "record_va": "0x428F8A",
+          "topwin_label": "28C010 (128K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 131071,
+            "0x350": 4294836224,
+            "0x34C": 127,
+            "0x354": 36,
+            "0x356": 35,
+            "0x35C": 5000
+          }
+        },
+        "5": {
+          "record_va": "0x429010",
+          "topwin_label": "28C020 (256K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 262143,
+            "0x350": 4294705152,
+            "0x34C": 127,
+            "0x354": 36,
+            "0x356": 35,
+            "0x35C": 5000
+          }
+        },
+        "6": {
+          "record_va": "0x4290A0",
+          "topwin_label": "28C040 (512K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 524287,
+            "0x350": 4294443008,
+            "0x34C": 255,
+            "0x354": 36,
+            "0x356": 35,
+            "0x35C": 5000
+          }
+        },
+        "7": {
+          "record_va": "0x429126",
+          "topwin_label": "28C040A (512K)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 524287,
+            "0x350": 4294443008,
+            "0x34C": 255,
+            "0x354": 36,
+            "0x356": 35,
+            "0x35C": 5000
+          }
+        }
+      }
+    },
+    "MX29F": {
+      "initializer_va": "0x42D964",
+      "profiles": {
+        "1": {
+          "record_va": "0x42DA14",
+          "topwin_label": "Mx29f010/001",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "2": {
+          "record_va": "0x42DA85",
+          "topwin_label": "Mx29f020/002",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "3": {
+          "record_va": "0x42DAF6",
+          "topwin_label": "Mx29f040/004",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "4": {
+          "record_va": "0x42DB67",
+          "topwin_label": "29f001 BX-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "5": {
+          "record_va": "0x42DC14",
+          "topwin_label": "29f001 BX-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "6": {
+          "record_va": "0x42DCC4",
+          "topwin_label": "29f002 Bx-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "7": {
+          "record_va": "0x42DD7F",
+          "topwin_label": "29f002 Bx-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "8": {
+          "record_va": "0x42DE35",
+          "topwin_label": "29f004 Bx-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "9": {
+          "record_va": "0x42DF11",
+          "topwin_label": "29f004 Bx-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "10": {
+          "record_va": "0x42DFE5",
+          "topwin_label": "29f008 Bx-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 1048576,
+          "address_or_mask": 4293918720,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 1048575,
+            "0x35C": 4293918720,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "11": {
+          "record_va": "0x42E0E0",
+          "topwin_label": "29f008 Bx-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 1048576,
+          "address_or_mask": 4293918720,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 1048575,
+            "0x35C": 4293918720,
+            "0x361": 36,
+            "0x362": 5
+          }
+        }
+      }
+    },
+    "PI28F001": {
+      "initializer_va": "0x4264C8",
+      "profiles": {
+        "1": {
+          "record_va": "0x426559",
+          "topwin_label": "i28f001 BX-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x354": 131071,
+            "0x358": 4294836224,
+            "0x35D": 36,
+            "0x360": 12000,
+            "0x35E": 5
+          }
+        },
+        "2": {
+          "record_va": "0x426658",
+          "topwin_label": "i28f001 BX-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x354": 131071,
+            "0x358": 4294836224,
+            "0x35D": 36,
+            "0x360": 12000,
+            "0x35E": 5
+          }
+        },
+        "3": {
+          "record_va": "0x426751",
+          "topwin_label": "i28f002 BC-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x354": 262143,
+            "0x358": 4294705152,
+            "0x35D": 36,
+            "0x360": 12000,
+            "0x35E": 5
+          }
+        },
+        "4": {
+          "record_va": "0x42684C",
+          "topwin_label": "i28f002 BC-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x354": 262143,
+            "0x358": 4294705152,
+            "0x35D": 36,
+            "0x360": 12000,
+            "0x35E": 5
+          }
+        }
+      }
+    },
+    "SST28VF040": {
+      "initializer_va": "0x53E088",
+      "profiles": {
+        "1": {
+          "record_va": "0x53E11C",
+          "topwin_label": "28f256A",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 268402688,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 32767,
+            "0x34C": 268402688,
+            "0x351": 36,
+            "0x352": 0,
+            "0x360": 1
+          }
+        },
+        "2": {
+          "record_va": "0x53E19D",
+          "topwin_label": "28f257A",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 32767,
+            "0x34C": 4294934528,
+            "0x351": 36,
+            "0x352": 0,
+            "0x360": 1
+          }
+        },
+        "3": {
+          "record_va": "0x53E21E",
+          "topwin_label": "28f512A",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 65535,
+            "0x34C": 4294901760,
+            "0x351": 36,
+            "0x352": 0,
+            "0x360": 1
+          }
+        },
+        "4": {
+          "record_va": "0x53E29F",
+          "topwin_label": "28f010A",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 131071,
+            "0x34C": 4294836224,
+            "0x351": 36,
+            "0x352": 0,
+            "0x360": 1
+          }
+        },
+        "5": {
+          "record_va": "0x53E338",
+          "topwin_label": "28f020A",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 262143,
+            "0x34C": 4294705152,
+            "0x351": 36,
+            "0x352": 0,
+            "0x360": 1
+          }
+        },
+        "6": {
+          "record_va": "0x53E3CE",
+          "topwin_label": "28f040A",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x348": 524287,
+            "0x34C": 4294443008,
+            "0x351": 36,
+            "0x352": 0,
+            "0x360": 1
+          }
+        }
+      }
+    },
+    "P29F": {
+      "initializer_va": "0x423900",
+      "profiles": {
+        "1": {
+          "record_va": "0x4239AC",
+          "topwin_label": "29f256",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 32767,
+            "0x35C": 4294934528,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "2": {
+          "record_va": "0x423A21",
+          "topwin_label": "29f512",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 65535,
+            "0x35C": 4294901760,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "3": {
+          "record_va": "0x423A8E",
+          "topwin_label": "29f010",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "4": {
+          "record_va": "0x423AFB",
+          "topwin_label": "29f020",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "5": {
+          "record_va": "0x423B68",
+          "topwin_label": "29f040",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36,
+            "0x362": 0
+          }
+        },
+        "6": {
+          "record_va": "0x423BD9",
+          "topwin_label": "29f001 BX-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "7": {
+          "record_va": "0x423C86",
+          "topwin_label": "29f001 BX-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 131071,
+            "0x35C": 4294836224,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "8": {
+          "record_va": "0x423D30",
+          "topwin_label": "29f002 Bx-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "9": {
+          "record_va": "0x423DF4",
+          "topwin_label": "29f002 Bx-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 262143,
+            "0x35C": 4294705152,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "10": {
+          "record_va": "0x423EB2",
+          "topwin_label": "29f004 Bx-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "11": {
+          "record_va": "0x423F86",
+          "topwin_label": "29f004 Bx-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 524287,
+            "0x35C": 4294443008,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "12": {
+          "record_va": "0x42405A",
+          "topwin_label": "29f008 Bx-T ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 1048576,
+          "address_or_mask": 4293918720,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 1048575,
+            "0x35C": 4293918720,
+            "0x361": 36,
+            "0x362": 5
+          }
+        },
+        "13": {
+          "record_va": "0x424155",
+          "topwin_label": "29f008 Bx-B ",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 1048576,
+          "address_or_mask": 4293918720,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x358": 1048575,
+            "0x35C": 4293918720,
+            "0x361": 36,
+            "0x362": 5
+          }
+        }
+      }
+    },
+    "PW27": {
+      "initializer_va": "0x41D248",
+      "profiles": {
+        "1": {
+          "record_va": "0x41D2D6",
+          "topwin_label": "W27e512 (64Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 65536,
+          "address_or_mask": 4294901760,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 65535,
+            "0x348": 4294901760,
+            "0x34C": 34,
+            "0x34D": 28,
+            "0x34E": 26,
+            "0x354": 5000
+          }
+        },
+        "2": {
+          "record_va": "0x41D350",
+          "topwin_label": "W27e010 (128Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 131072,
+          "address_or_mask": 4294836224,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 131071,
+            "0x348": 4294836224,
+            "0x34C": 36,
+            "0x34D": 5,
+            "0x34E": 35,
+            "0x354": 5000
+          }
+        },
+        "3": {
+          "record_va": "0x41D3CA",
+          "topwin_label": "W27e020 (256Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 262144,
+          "address_or_mask": 4294705152,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 262143,
+            "0x348": 4294705152,
+            "0x34C": 36,
+            "0x34D": 5,
+            "0x34E": 35,
+            "0x354": 5000
+          }
+        },
+        "4": {
+          "record_va": "0x41D444",
+          "topwin_label": "W27e040 (512Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 524288,
+          "address_or_mask": 4294443008,
+          "vcc_contact": 36,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 524287,
+            "0x348": 4294443008,
+            "0x34C": 36,
+            "0x34D": 5,
+            "0x34E": 26,
+            "0x354": 5000
+          }
+        },
+        "5": {
+          "record_va": "0x41D4B4",
+          "topwin_label": "W27e256  (32Kx8)",
+          "bitstream": "top2003.bit",
+          "capacity_bytes": 32768,
+          "address_or_mask": 4294934528,
+          "vcc_contact": 34,
+          "topwin_vcc_mv": 5000,
+          "raw_fields": {
+            "0x340": 32767,
+            "0x348": 4294934528,
+            "0x34C": 34,
+            "0x34D": 7,
+            "0x34E": 26,
+            "0x354": 5000
+          }
+        }
+      }
+    },
+    "I27CX": {
+      "initializer_va": "0x4FA4FC",
+      "profiles": {
+        "1": {
+          "record_va": "0x4FA527",
+          "bitstream": "m27c160dip42.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x34C": 131071,
+            "0x398": 4286578686,
+            "0x39C": 255,
+            "0x350": 262143,
+            "0x3A0": 4294967294,
+            "0x3A4": 255,
+            "0x354": 524287,
+            "0x3A8": 4294967295,
+            "0x3AC": 255,
+            "0x358": 1048575,
+            "0x3B0": 4294967295,
+            "0x3B4": 33023,
+            "0x35C": 2097151,
+            "0x3B8": 4294967295,
+            "0x3BC": 33279,
+            "0x334": 65535,
+            "0x33B": 100,
+            "0x339": 21,
+            "0x33A": 31,
+            "0x338": 2
+          },
+          "last_address_by_mem": {
+            "2": 131071,
+            "3": 262143,
+            "4": 524287,
+            "5": 1048575,
+            "6": 2097151
+          }
+        },
+        "2": {
+          "record_va": "0x4FA69F",
+          "bitstream": "at27c2048dip40.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x34C": 131071,
+            "0x398": 4294967295,
+            "0x39C": 223,
+            "0x350": 262143,
+            "0x3A0": 4294967295,
+            "0x3A4": 255,
+            "0x334": 65535,
+            "0x33B": 100,
+            "0x339": 40,
+            "0x33A": 1,
+            "0x338": 4
+          },
+          "last_address_by_mem": {
+            "2": 131071,
+            "3": 262143
+          }
+        },
+        "3": {
+          "record_va": "0x4FA7B4",
+          "bitstream": "at27c4096dip40.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x354": 524287,
+            "0x3A8": 4294967295,
+            "0x3AC": 255,
+            "0x334": 65535,
+            "0x33B": 100,
+            "0x339": 40,
+            "0x33A": 1,
+            "0x338": 2
+          },
+          "last_address_by_mem": {
+            "4": 524287
+          }
+        },
+        "4": {
+          "record_va": "0x4FA8A8",
+          "bitstream": "at27c2048p44.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x34C": 131071,
+            "0x398": 4294967295,
+            "0x39C": 223,
+            "0x350": 262143,
+            "0x3A0": 4294967295,
+            "0x3A4": 255,
+            "0x334": 65535,
+            "0x33B": 100,
+            "0x339": 42,
+            "0x33A": 48,
+            "0x338": 4
+          },
+          "last_address_by_mem": {
+            "2": 131071,
+            "3": 262143
+          }
+        },
+        "5": {
+          "record_va": "0x4FA9BD",
+          "bitstream": "at27c4096p44.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x354": 524287,
+            "0x3A8": 4294967295,
+            "0x3AC": 255,
+            "0x334": 65535,
+            "0x33B": 12,
+            "0x339": 42,
+            "0x33A": 48,
+            "0x338": 2
+          },
+          "last_address_by_mem": {
+            "4": 524287
+          }
+        },
+        "6": {
+          "record_va": "0x4FAAB1",
+          "bitstream": "m27c322dip42.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x35C": 2097151,
+            "0x3B8": 4294967295,
+            "0x3BC": 33279,
+            "0x360": 4194303,
+            "0x3C0": 4294967295,
+            "0x3C4": 33279,
+            "0x334": 65535,
+            "0x33B": 100,
+            "0x339": 21,
+            "0x33A": 12,
+            "0x338": 2
+          },
+          "last_address_by_mem": {
+            "6": 2097151,
+            "7": 4194303
+          }
+        },
+        "7": {
+          "record_va": "0x4FABC6",
+          "bitstream": "m27v320sop44.bit",
+          "raw_fields": {
+            "0x388": 0,
+            "0x38C": 0,
+            "0x35C": 2097151,
+            "0x3B8": 4294967295,
+            "0x3BC": 33279,
+            "0x360": 4194303,
+            "0x3C0": 4294967295,
+            "0x3C4": 33279,
+            "0x334": 65535,
+            "0x33B": 100,
+            "0x339": 21,
+            "0x33A": 12,
+            "0x338": 2
+          },
+          "last_address_by_mem": {
+            "6": 2097151,
+            "7": 4194303
+          }
+        }
+      },
+      "selector_parameters": [
+        "mem",
+        "we0",
+        "dly",
+        "vcc"
+      ]
+    },
+    "F640": {
+      "initializer_va": "0x4F13D0",
+      "profiles": {
+        "1": {
+          "record_va": "0x4F13FB",
+          "bitstream": "intel48tsop16.bit",
+          "raw_fields": {
+            "0x364": 16,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 4294967294,
+            "0x3AC": 15615,
+            "0x37C": 262143,
+            "0x3B0": 4294967295,
+            "0x3B4": 15615,
+            "0x380": 524287,
+            "0x3B8": 4294967295,
+            "0x3BC": 15615,
+            "0x384": 1048575,
+            "0x3C0": 4294967295,
+            "0x3C4": 48383,
+            "0x388": 2097151,
+            "0x3C8": 4294967295,
+            "0x3CC": 64767,
+            "0x38C": 4194303,
+            "0x3D0": 4294967295,
+            "0x3D4": 64767,
+            "0x390": 8388607,
+            "0x3D8": 4294967295,
+            "0x3DC": 65279,
+            "0x360": 65535,
+            "0x36E": 100,
+            "0x36C": 21,
+            "0x36D": 45,
+            "0x394": 4096,
+            "0x398": 32768
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        },
+        "2": {
+          "record_va": "0x4F158C",
+          "bitstream": "intel40ts08.bit",
+          "raw_fields": {
+            "0x364": 8,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x37C": 262143,
+            "0x3B0": 4093378553,
+            "0x3B4": 255,
+            "0x380": 524287,
+            "0x3B8": 4093378559,
+            "0x3BC": 255,
+            "0x384": 1048575,
+            "0x3C0": 4093378559,
+            "0x3C4": 255,
+            "0x388": 2097151,
+            "0x3C8": 4093378559,
+            "0x3CC": 255,
+            "0x38C": 4194303,
+            "0x3D0": 4093378559,
+            "0x3D4": 255,
+            "0x390": 8388607,
+            "0x3D8": 4093378559,
+            "0x3DC": 255,
+            "0x360": 65535,
+            "0x36E": 101,
+            "0x36C": 101,
+            "0x36D": 1,
+            "0x394": 8192,
+            "0x398": 65536
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        },
+        "3": {
+          "record_va": "0x4F171D",
+          "bitstream": "intel48tsop16.bit",
+          "raw_fields": {
+            "0x364": 16,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 4294967294,
+            "0x3AC": 15615,
+            "0x37C": 262143,
+            "0x3B0": 4294967295,
+            "0x3B4": 15615,
+            "0x380": 524287,
+            "0x3B8": 4294967295,
+            "0x3BC": 15615,
+            "0x384": 1048575,
+            "0x3C0": 4294967295,
+            "0x3C4": 48383,
+            "0x388": 2097151,
+            "0x3C8": 4294967295,
+            "0x3CC": 64767,
+            "0x38C": 4194303,
+            "0x3D0": 4294967295,
+            "0x3D4": 64767,
+            "0x390": 8388607,
+            "0x3D8": 4294967295,
+            "0x3DC": 65279,
+            "0x360": 65535,
+            "0x36E": 100,
+            "0x36C": 21,
+            "0x36D": 45,
+            "0x394": 4096,
+            "0x398": 65536
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        },
+        "4": {
+          "record_va": "0x4F18AE",
+          "bitstream": "intel40ts08.bit",
+          "raw_fields": {
+            "0x364": 8,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x37C": 262143,
+            "0x3B0": 4093378553,
+            "0x3B4": 255,
+            "0x380": 524287,
+            "0x3B8": 4093378559,
+            "0x3BC": 255,
+            "0x384": 1048575,
+            "0x3C0": 4093378559,
+            "0x3C4": 255,
+            "0x388": 2097151,
+            "0x3C8": 4093378559,
+            "0x3CC": 255,
+            "0x38C": 4194303,
+            "0x3D0": 4093378559,
+            "0x3D4": 255,
+            "0x390": 8388607,
+            "0x3D8": 4093378559,
+            "0x3DC": 255,
+            "0x360": 65535,
+            "0x36E": 101,
+            "0x36C": 101,
+            "0x36D": 1,
+            "0x394": 8192,
+            "0x398": 131072
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        },
+        "5": {
+          "record_va": "0x4F1A3F",
+          "bitstream": "intel44sop.bit",
+          "raw_fields": {
+            "0x364": 16,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 4294967294,
+            "0x3AC": 15615,
+            "0x37C": 262143,
+            "0x3B0": 4294967295,
+            "0x3B4": 15615,
+            "0x380": 524287,
+            "0x3B8": 4294967295,
+            "0x3BC": 15615,
+            "0x384": 1048575,
+            "0x3C0": 4294967295,
+            "0x3C4": 48383,
+            "0x360": 65535,
+            "0x36E": 100,
+            "0x36C": 21,
+            "0x36D": 47,
+            "0x394": 4096,
+            "0x398": 32768
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575
+          }
+        },
+        "6": {
+          "record_va": "0x4F1B6D",
+          "bitstream": "intel44sop.bit",
+          "raw_fields": {
+            "0x364": 8,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 4294967294,
+            "0x3AC": 15615,
+            "0x37C": 262143,
+            "0x3B0": 4294967295,
+            "0x3B4": 15615,
+            "0x380": 524287,
+            "0x3B8": 4294967295,
+            "0x3BC": 15615,
+            "0x384": 1048575,
+            "0x3C0": 4294967295,
+            "0x3C4": 48383,
+            "0x360": 65535,
+            "0x36E": 100,
+            "0x36C": 21,
+            "0x36D": 47,
+            "0x394": 4096,
+            "0x398": 32768
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575
+          }
+        },
+        "7": {
+          "record_va": "0x4F1C9B",
+          "bitstream": "intel44sop.bit",
+          "raw_fields": {
+            "0x364": 8,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 4294967294,
+            "0x3AC": 15615,
+            "0x37C": 262143,
+            "0x3B0": 4294967295,
+            "0x3B4": 15615,
+            "0x380": 524287,
+            "0x3B8": 4294967295,
+            "0x3BC": 15615,
+            "0x384": 1048575,
+            "0x3C0": 4294967295,
+            "0x3C4": 48383,
+            "0x360": 65535,
+            "0x36E": 5,
+            "0x36C": 11,
+            "0x36D": 32,
+            "0x394": 4096,
+            "0x398": 32768
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575
+          }
+        },
+        "8": {
+          "record_va": "0x4F1DC9",
+          "bitstream": "p28f001bxdip32.bit",
+          "raw_fields": {
+            "0x364": 8,
+            "0x3A0": 0,
+            "0x3A4": 0,
+            "0x378": 131071,
+            "0x3A8": 0,
+            "0x3AC": 0,
+            "0x37C": 262143,
+            "0x3B0": 0,
+            "0x3B4": 0,
+            "0x380": 524287,
+            "0x3B8": 0,
+            "0x3BC": 0,
+            "0x384": 1048575,
+            "0x3C0": 0,
+            "0x3C4": 0,
+            "0x388": 2097151,
+            "0x3C8": 0,
+            "0x3CC": 0,
+            "0x38C": 4194303,
+            "0x3D0": 0,
+            "0x3D4": 0,
+            "0x390": 8388607,
+            "0x3D8": 0,
+            "0x3DC": 0,
+            "0x360": 65535,
+            "0x36E": 20,
+            "0x36C": 36,
+            "0x36D": 5,
+            "0x394": 8192,
+            "0x398": 131072
+          },
+          "last_address_by_mem": {
+            "1": 131071,
+            "2": 262143,
+            "3": 524287,
+            "4": 1048575,
+            "5": 2097151,
+            "6": 4194303,
+            "7": 8388607
+          }
+        }
+      },
+      "selector_parameters": [
+        "mem",
+        "dly",
+        "era",
+        "oth",
+        "vp2",
+        "vcc"
+      ]
+    },
+    "PHI8758": {
+      "initializer_va": "0x45D668",
+      "profiles": {
+        "1": {
+          "record_va": "0x45D6DB",
+          "topwin_label": "1: 8751",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 4095,
+            "0x344": 21,
+            "0x345": 146,
+            "0x346": 146,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 4096
+        },
+        "2": {
+          "record_va": "0x45D741",
+          "topwin_label": "2: 87C51",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 4095,
+            "0x344": 21,
+            "0x345": 146,
+            "0x346": 146,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 4096
+        },
+        "3": {
+          "record_va": "0x45D7A6",
+          "topwin_label": "3: 8752",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 8191,
+            "0x344": 21,
+            "0x345": 151,
+            "0x346": 192,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 8192
+        },
+        "4": {
+          "record_va": "0x45D80C",
+          "topwin_label": "4: 87C52",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 8191,
+            "0x344": 21,
+            "0x345": 151,
+            "0x346": 192,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 8192
+        },
+        "5": {
+          "record_va": "0x45D872",
+          "topwin_label": "5: 87C54",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 16383,
+            "0x344": 21,
+            "0x345": 187,
+            "0x346": 193,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 16384
+        },
+        "6": {
+          "record_va": "0x45D8D8",
+          "topwin_label": "6: 87C58",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 32767,
+            "0x344": 21,
+            "0x345": 189,
+            "0x346": 194,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 32768
+        },
+        "7": {
+          "record_va": "0x45D940",
+          "topwin_label": "7: 87C51FA",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 8191,
+            "0x344": 21,
+            "0x345": 177,
+            "0x346": 192,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 8192
+        },
+        "8": {
+          "record_va": "0x45D9A8",
+          "topwin_label": "8: 87C51FB",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 16383,
+            "0x344": 21,
+            "0x345": 178,
+            "0x346": 193,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 16384
+        },
+        "9": {
+          "record_va": "0x45DA10",
+          "topwin_label": "9: 87C51FC",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 32767,
+            "0x344": 21,
+            "0x345": 179,
+            "0x346": 194,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 32768
+        },
+        "10": {
+          "record_va": "0x45DA7B",
+          "topwin_label": "10: 87C51RA+",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 8191,
+            "0x344": 21,
+            "0x345": 202,
+            "0x346": 192,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 8192
+        },
+        "11": {
+          "record_va": "0x45DAE6",
+          "topwin_label": "11: 87C51RB+",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 16383,
+            "0x344": 21,
+            "0x345": 203,
+            "0x346": 193,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 16384
+        },
+        "12": {
+          "record_va": "0x45DB51",
+          "topwin_label": "12: 87C51RC+",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 32767,
+            "0x344": 21,
+            "0x345": 204,
+            "0x346": 194,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 32768
+        },
+        "13": {
+          "record_va": "0x45DBBC",
+          "topwin_label": "13: 87C51RD+",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 32767,
+            "0x344": 21,
+            "0x345": 205,
+            "0x346": 195,
+            "0x34C": 1,
+            "0x343": 1
+          },
+          "capacity_bytes": 32768
+        },
+        "14": {
+          "record_va": "0x45DC25",
+          "topwin_label": "14: 97C51",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 4095,
+            "0x344": 21,
+            "0x345": 146,
+            "0x346": 146,
+            "0x343": 1
+          },
+          "capacity_bytes": 4096
+        },
+        "15": {
+          "record_va": "0x45DC8A",
+          "topwin_label": "15: 97C52",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 8191,
+            "0x344": 21,
+            "0x345": 151,
+            "0x346": 192,
+            "0x343": 1
+          },
+          "capacity_bytes": 8192
+        },
+        "16": {
+          "record_va": "0x45DCEF",
+          "topwin_label": "16: 97C54",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 16383,
+            "0x344": 21,
+            "0x345": 187,
+            "0x346": 193,
+            "0x343": 1
+          },
+          "capacity_bytes": 16384
+        },
+        "17": {
+          "record_va": "0x45DD54",
+          "topwin_label": "17: 97C58",
+          "raw_fields": {
+            "0x340": 13,
+            "0x341": 19,
+            "0x348": 32767,
+            "0x344": 21,
+            "0x345": 189,
+            "0x346": 194,
+            "0x343": 1
+          },
+          "capacity_bytes": 32768
+        }
+      },
+      "selector_parameters": [
+        "vcc",
+        "clk"
+      ]
+    },
+    "P89C51": {
+      "initializer_va": "0x41217C",
+      "profiles": {
+        "1": {
+          "record_va": "0x412206",
+          "topwin_label": "1: AT89C51",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 4095
+          },
+          "capacity_bytes": 4096
+        },
+        "2": {
+          "record_va": "0x41225D",
+          "topwin_label": "2: AT89LV51",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 4095
+          },
+          "capacity_bytes": 4096
+        },
+        "3": {
+          "record_va": "0x4122B6",
+          "topwin_label": "3: AT89C52",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 8191
+          },
+          "capacity_bytes": 8192
+        },
+        "4": {
+          "record_va": "0x41230D",
+          "topwin_label": "4: AT89LV52",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 8191
+          },
+          "capacity_bytes": 8192
+        },
+        "5": {
+          "record_va": "0x412366",
+          "topwin_label": "5: AT89C55",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 20479
+          },
+          "capacity_bytes": 20480
+        },
+        "6": {
+          "record_va": "0x4123BF",
+          "topwin_label": "6: AT80F51",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 4095
+          },
+          "capacity_bytes": 4096
+        },
+        "7": {
+          "record_va": "0x412418",
+          "topwin_label": "7: AT80F52",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 8191
+          },
+          "capacity_bytes": 8192
+        },
+        "8": {
+          "record_va": "0x412473",
+          "topwin_label": "8: AT87F51(OTP)",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 4095,
+            "0x338": 1
+          },
+          "capacity_bytes": 4096
+        },
+        "9": {
+          "record_va": "0x4124D0",
+          "topwin_label": "9: AT87F52(OTP)",
+          "raw_fields": {
+            "0x330": 12,
+            "0x331": 19,
+            "0x332": 1,
+            "0x334": 8191,
+            "0x338": 1
+          },
+          "capacity_bytes": 8192
+        }
+      }
+    }
+  }
+}

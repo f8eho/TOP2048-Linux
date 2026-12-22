@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TOP2048-Linux
+Comment=USB memory programmer and logic tester
+Comment[fr]=Programmateur de mémoires et testeur de circuits logiques
+Exec=top2048-gui
+Icon=top2048
+Terminal=false
+Categories=Development;Electronics;
